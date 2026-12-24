@@ -1,4 +1,4 @@
-# Guide to the mouse lung tumor single-cell dataset: Batch01
+# Guide to the mouse lung tumor single-cell dataset
 
 This document describes what was measured, what the files contain, and how to
 interpret the initial Cell Ranger results. It is an introduction to the data,
@@ -6,8 +6,7 @@ not a completed biological analysis.
 
 ## Study overview
 
-- Project: CICPT-5803, Jiang/Yun, mouse lung tumor single-cell sequencing.
-- Study description in the submission form: KL and KLN mouse lung tumors, four
+- Study: KL and KLN mouse lung tumors, four
   samples per group, collected four months after Cre induction. Samples A–D
   (1916, 1992, 1993, 1996) are KL; samples E–H (2012, 2010, 2161, 2141)
   are KLN.
@@ -66,19 +65,10 @@ call alone does not prove that a cell is not a T cell.
 | CDR3 | A highly variable part of the receptor sequence commonly used, together with chain information, to describe and compare TCRs. |
 | QC | Quality control: checks on libraries, sequencing and cell calls. A warning identifies something to investigate; it does not by itself prove a sample is unusable. |
 
-## Data location and processing
+## Data processing
 
-The source is
-`/share/lab_teng/data/sequencing/CICPT-5803-Yun-10x-2026/Batch01`.
-It is being copied into `Batch01/` alongside this summary; copy completeness
-must be verified separately.
-
-The batch contains a spreadsheet manifest, processing notes, one
-`<sample>-Multi.csv` Cell Ranger configuration per sample, eight
-`<sample>-Count/` run directories and a sequencing run directory named
-`261030_A01882_0656_AH3FMYDSXG-fastq01/`. The latter contains RNA and TCR
-FASTQs and demultiplexing reports. Files under `SC_MULTI_CS/` and other run
-metadata are pipeline intermediates; most downstream work starts in `outs/`.
+The dataset includes Cell Ranger outputs for eight samples. Downstream analysis
+uses the filtered gene-expression matrices and TCR contig annotations.
 
 ### Key output files
 
@@ -102,26 +92,18 @@ with a sample ID, for example `1916`.
 | `vdj_t/all_contig_annotations.csv` | Annotations for the broader set of assembled V(D)J contigs, not just the filtered per-sample calls. |
 | `per_sample_outs/<sample>-Count/sample_cloupe.cloupe`, `per_sample_outs/<sample>-Count/vdj_t/vloupe.vloupe` | Files for 10x Loupe Browser and Loupe V(D)J Browser, respectively. |
 
-These are representative output paths inspected in the 1916 run; check the
-other sample directories and copy completion before using them. The original
-FASTQs are needed if the data must be reprocessed from reads; the filtered
-matrices and TCR tables are sufficient starting points for many downstream
-analyses.
+The original FASTQs are needed if the data must be reprocessed from reads; the
+filtered matrices and TCR tables are sufficient starting points for many
+downstream analyses.
 
 All eight multi configuration files specify mouse references:
 
 - GEX: `refdata-gex-GRCm39-2024-A`.
 - V(D)J: `refdata-cellranger-vdj-GRCm38-alts-ensembl-7.0.0`.
 
-The manifest instead lists human GRCh38 references, and the December 1 email
-asks the core to confirm whether that is a typo. The configuration files
-indicate mouse references were specified for the runs, but the discrepancy
-still needs confirmation with the core. The GEX and V(D)J references use
-different mouse genome builds.
-
-The manifest also lists project ID CICPT-5136, whereas the email subject and
-batch directory identify CICPT-5803. Confirm the correct identifier with the
-core.
+The manifest lists human GRCh38 references, whereas the configurations specify
+mouse references; this discrepancy remains unresolved. The GEX and V(D)J
+references use different mouse genome builds.
 
 ## Cell Ranger results: gene expression
 
@@ -197,7 +179,7 @@ individual QC reports.
 
 ## Suggested starting workflow
 
-1. Verify the copy is complete, review each `qc_report.html` and
+1. Review each `qc_report.html` and
    `web_summary.html`, and resolve the metadata questions below.
 2. Load each filtered GEX matrix into an analysis framework such as Seurat or
    Scanpy. Retain the original UMI counts and record sample IDs.
@@ -223,6 +205,6 @@ Further reading: [10x V(D)J troubleshooting](https://kb.10xgenomics.com/s/articl
 
 1. Confirm the KL/KLN model definitions and the relationship between the
    reported six-mouse collection and the eight samples.
-2. Confirm the actual reference versions and correct project ID with the core.
+2. Confirm the actual reference versions.
 3. Review each V(D)J QC report and determine whether any warnings affect the
    intended analysis.
