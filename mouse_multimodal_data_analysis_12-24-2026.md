@@ -356,11 +356,39 @@ Harmony resolution 0.6 produced 34 clusters. Preliminary consolidation assigned 
 
 ### 7.2 Harmony marker and representative-gene figures
 
+The marker plots serve different purposes:
+
+- The first plot uses predefined, canonical lineage signatures selected before
+  reviewing the Harmony cluster results. These genes are therefore not
+  experimentally discovered marker genes from this dataset.
+- The next two plots use genes that were discovered from the existing Harmony
+  resolution-0.6 cluster-versus-rest differential-expression results and
+  supported by the local mouse CellMarker reference. These lists were ranked
+  using dataset-derived expression and cluster consistency, not simply copied
+  from a canonical marker list.
+
+The 10-gene list is a subset of the 20-gene list. Dot size represents the
+percentage of cells expressing each gene, and dot color represents scaled
+average normalized RNA expression. Unresolved and proliferating cells remain
+visible in the plots but do not receive lineage-marker lists.
+
 ![Canonical Harmony major-type marker dot plot](report_figures/report_figures_2026-12-20/figures/harmony/canonical_markers_dotplot_major_cell_type.png)
+
+*Figure: Canonical four-gene lineage signatures, selected in advance rather
+than identified by the Harmony differential-expression results.*
 
 ![Ten representative CellMarker-supported Harmony markers](report_figures/results/15_harmony_reference_markers_2026-12-23/harmony_reference_supported_top10_dotplot.png)
 
+*Figure: Ten representative genes per biological cell type, selected from
+significant positive Harmony cluster markers that have mouse CellMarker
+support and ranked using expression specificity and cluster consistency in this
+dataset.*
+
 ![Twenty representative CellMarker-supported Harmony markers](report_figures/results/15_harmony_reference_markers_2026-12-23/harmony_reference_supported_top20_dotplot.png)
+
+*Figure: Twenty representative genes per biological cell type, selected using
+the same dataset-derived CellMarker-supported marker-ranking procedure as the
+10-gene figure.*
 
 [10-marker PDF](report_figures/results/15_harmony_reference_markers_2026-12-23/harmony_reference_supported_top10_dotplot.pdf) · [20-marker PDF](report_figures/results/15_harmony_reference_markers_2026-12-23/harmony_reference_supported_top20_dotplot.pdf) · [Top 10 selections](report_figures/results/15_harmony_reference_markers_2026-12-23/selected_markers_top10.csv) · [Top 20 selections](report_figures/results/15_harmony_reference_markers_2026-12-23/selected_markers_top20.csv) · [Selection method](report_figures/results/15_harmony_reference_markers_2026-12-23/README.txt)
 
