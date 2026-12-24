@@ -8,9 +8,9 @@ not a completed biological analysis.
 
 - Project: CICPT-5803, Jiang/Yun, mouse lung tumor single-cell sequencing.
 - Study description in the submission form: KL and KLN mouse lung tumors, four
-  samples per group, collected four months after Cre induction. The available
-  manifest does not assign individual sample IDs to KL or KLN; obtain that
-  mapping before group comparisons.
+  samples per group, collected four months after Cre induction. Samples A–D
+  (1916, 1992, 1993, 1996) are KL; samples E–H (2012, 2010, 2161, 2141)
+  are KLN.
 - Eight fresh, dissociated tumor samples: 1916, 1992, 1993, 1996, 2012, 2010,
   2161 and 2141.
 - Assay: 10x Genomics single-cell 5' v3 gene expression (GEX) and T-cell
@@ -19,9 +19,9 @@ not a completed biological analysis.
 - The manifest lists NovaSeq-S4-200, and the processing notes specify
   bcl-convert 4.2.4 and Cell Ranger 10.0.0.
 
-The individual sample-to-group assignments and the definitions of the KL and
-KLN models are not given in the available manifest. Do not infer either from
-the sample IDs.
+The KL/KLN assignment is A–D = KL and E–H = KLN. These labels are experimental
+group assignments, not tissue types or genotypes. Genotype values remain
+unassigned in `sample_metadata.csv`.
 
 ## How the assay works
 
@@ -212,7 +212,7 @@ individual QC reports.
    have a TCR call. Clonotype labels are sample-local, so compare receptor
    sequences and chain definitions rather than assuming identical labels across
    samples identify the same clone.
-6. Once sample-to-group assignments are confirmed, compare KL and KLN using
+6. Compare KL and KLN using
    the biological samples as replicates. Cells from the same mouse are not
    independent biological replicates; sample-aware or pseudobulk analyses can
    help avoid treating them as such.
@@ -221,8 +221,8 @@ Further reading: [10x V(D)J troubleshooting](https://kb.10xgenomics.com/s/articl
 
 ## Outstanding questions
 
-1. Confirm the KL/KLN model definitions, sample-to-group assignments, and the
-   relationship between the reported six-mouse collection and the eight samples.
+1. Confirm the KL/KLN model definitions and the relationship between the
+   reported six-mouse collection and the eight samples.
 2. Confirm the actual reference versions and correct project ID with the core.
 3. Review each V(D)J QC report and determine whether any warnings affect the
    intended analysis.

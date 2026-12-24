@@ -303,7 +303,7 @@ The lineage markers separated as expected: T, B, NK, myeloid, neutrophil, epithe
 
 ![Major cell-type percentage heatmap](report_figures/report_figures_2026-12-16/heatmap_percent_by_sample.png)
 
-Sample A was 35.7% neutrophils and 35.5% epithelial cells. Sample C was 59.6% epithelial cells. Samples D–H were more macrophage/endothelial rich. These are pooled cell fractions, not sample-level statistical comparisons. Seven clusters were nearly capture-specific, so no genotype or condition interpretation can be made without experimental group labels.
+Sample A was 35.7% neutrophils and 35.5% epithelial cells. Sample C was 59.6% epithelial cells. Samples D–H were more macrophage/endothelial rich. These are pooled cell fractions, not sample-level statistical comparisons. Seven clusters were nearly capture-specific. KL and KLN are now represented by four captures each, but genotype values remain unassigned.
 
 [Major-type counts](report_figures/results/09_report_2026-12-16/major_cell_type_counts_by_sample.csv) · [Major-type percentages](report_figures/results/09_report_2026-12-16/major_cell_type_percent_by_sample.csv) · [Long-form counts](report_figures/results/09_report_2026-12-16/major_cell_type_counts_by_sample_long.csv) · [Major-type totals](report_figures/results/09_report_2026-12-16/major_cell_type_totals.csv) · [Stacked counts PDF](report_figures/results/09_report_2026-12-16/stacked_counts_by_sample.pdf) · [Stacked percentages PDF](report_figures/results/09_report_2026-12-16/stacked_percent_by_sample.pdf) · [Heatmap PDF](report_figures/results/09_report_2026-12-16/heatmap_percent_by_sample.pdf)
 
@@ -626,7 +626,7 @@ This is consistent with cytotoxic T-like cells sharing markers with NK cells. It
 5. **TCR evidence supported T-lineage hypotheses.** Recovery was 73.8–76.4% across methods, and unresolved, proliferating, and NK-like discrepancies contained plausible T-like RNA profiles.
 6. **TCR absence does not prove non-T identity.** TCR detection is affected by library filtering, chain pairing, RNA dropout, barcode matching, and assay sensitivity.
 7. **TCR data could not validate gamma-delta cells.** No TRG/TRD contigs were observed.
-8. **Captures were not confirmed experimental groups.** No condition, genotype, or sample-level statistical conclusion is possible.
+8. **KL/KLN group assignments are available.** A–D are KL and E–H are KLN. Genotype values remain unassigned, and the capture-level pooled compositions remain descriptive until sample-replicate statistics are performed.
 9. **Batch correction may remove biology.** Capture correction can remove capture-associated biological differences in addition to technical effects.
 10. **Ambient RNA and doublets remain unresolved.** Surfactant, epithelial, myeloid, and mixed lineage signals may reflect ambient RNA, residual doublets, or low-quality cells.
 11. **No inference of malignancy was performed.** Cancer-like CellMarker hits and unusual epithelial markers are screening signals only.
