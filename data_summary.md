@@ -200,11 +200,3 @@ individual QC reports.
    help avoid treating them as such.
 
 Further reading: [10x V(D)J troubleshooting](https://kb.10xgenomics.com/s/article/4863509310093-Web-summary-metrics-for-V-D-J-Troubleshooting).
-
-## Outstanding questions
-
-1. Confirm the KL/KLN model definitions and the relationship between the
-   reported six-mouse collection and the eight samples.
-2. Confirm the actual reference versions.
-3. Review each V(D)J QC report and determine whether any warnings affect the
-   intended analysis.
