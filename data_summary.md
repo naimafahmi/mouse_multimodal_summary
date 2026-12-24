@@ -177,26 +177,4 @@ These are upstream Cell Ranger metrics, not final cell counts after downstream
 filtering. For complete metrics and sample-specific warnings, consult the
 individual QC reports.
 
-## Suggested starting workflow
-
-1. Review each `qc_report.html` and
-   `web_summary.html`, and resolve the metadata questions below.
-2. Load each filtered GEX matrix into an analysis framework such as Seurat or
-   Scanpy. Retain the original UMI counts and record sample IDs.
-3. Inspect per-cell QC, including genes, UMIs, mitochondrial fraction and
-   potential doublets; choose thresholds in context rather than assuming a
-   single universal cutoff. Consider ambient RNA and tissue dissociation effects.
-4. Normalize and explore the data, identify cell populations using appropriate
-   mouse markers, and assess sample and batch effects. Cell clusters need
-   biological validation.
-5. Match filtered TCR contigs to GEX cells using both sample ID and the
-   compatible barcode. Check how many barcodes match; not every GEX cell will
-   have a TCR call. Clonotype labels are sample-local, so compare receptor
-   sequences and chain definitions rather than assuming identical labels across
-   samples identify the same clone.
-6. Compare KL and KLN using
-   the biological samples as replicates. Cells from the same mouse are not
-   independent biological replicates; sample-aware or pseudobulk analyses can
-   help avoid treating them as such.
-
 Further reading: [10x V(D)J troubleshooting](https://kb.10xgenomics.com/s/article/4863509310093-Web-summary-metrics-for-V-D-J-Troubleshooting).
