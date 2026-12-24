@@ -1,0 +1,11 @@
+"scope","agreement","cells","denominator","percent"
+"All labels","All three agree",100914,122076,82.6648972771061
+"All labels","PCA and Harmony only",14302,122076,11.7156525443167
+"All labels","PCA and SCT-CCA only",2317,122076,1.89799796847865
+"All labels","Harmony and SCT-CCA only",3720,122076,3.04728202103608
+"All labels","All three disagree",823,122076,0.674170189062551
+"Biological identities only","All three agree",99034,114065,86.8224258098453
+"Biological identities only","PCA and Harmony only",9886,114065,8.66698812080831
+"Biological identities only","PCA and SCT-CCA only",1715,114065,1.50352868978214
+"Biological identities only","Harmony and SCT-CCA only",3065,114065,2.68706439310919
+"Biological identities only","All three disagree",365,114065,0.319992986455091

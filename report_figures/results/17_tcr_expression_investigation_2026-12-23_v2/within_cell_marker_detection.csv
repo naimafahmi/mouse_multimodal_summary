@@ -1,0 +1,15 @@
+"panel","method","group","cells","cd3d_or_cd3e_cells","ncr1_or_klrb1c_cells","both_cd3_and_nk_marker_cells","trac_or_trbc_rna_cells","cd3_rag1_dntt_cells","cd4_and_cd8_rna_cells","cd3_and_csf1r_rna_cells"
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,9497,357,350,8321,75,325,160
+"pca_unresolved","PCA","Cluster 31: TCR+",460,453,2,2,441,330,368,8
+"pca_unresolved","PCA","Cluster 31: TCR-",58,50,0,0,38,27,34,1
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,9174,351,344,8011,2,252,157
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,449,2,2,436,332,370,7
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,50,0,0,40,26,33,1
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,9174,351,344,8011,2,252,157
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,11,0,0,10,1,1,2
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,103,29,2,78,0,2,35
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,344,5,5,331,73,76,6
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,28,9,3,35,4,6,0
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,7694,133,129,6699,335,589,139
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,1931,235,229,1768,1,28,26
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,232,2444,106,1151,0,10,5

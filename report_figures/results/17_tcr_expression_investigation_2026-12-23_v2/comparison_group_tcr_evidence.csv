@@ -1,0 +1,15 @@
+"panel","method","population","group","cells","productive_tcr_cells","paired_tra_trb_cells","matched_contig_cells","cells_all_contigs_high_confidence"
+"pca_unresolved","PCA","Unresolved","Annotated T, TCR+ reference",9787,9787,8386,9787,9787
+"pca_unresolved","PCA","Unresolved","Cluster 31: TCR+",460,460,213,460,460
+"pca_unresolved","PCA","Unresolved","Cluster 31: TCR-",58,0,0,0,0
+"harmony_unresolved","Harmony","Unresolved","Annotated T, TCR+ reference",9464,9464,8153,9464,9464
+"harmony_unresolved","Harmony","Unresolved","Cluster 26: TCR+",457,457,208,457,457
+"harmony_unresolved","Harmony","Unresolved","Cluster 26: TCR-",59,0,0,0,0
+"harmony_proliferating","Harmony","Proliferating cells","Annotated T, TCR+ reference",9464,9464,8153,9464,9464
+"harmony_proliferating","Harmony","Proliferating cells","Cluster 16: TCR+",18,18,9,18,18
+"harmony_proliferating","Harmony","Proliferating cells","Cluster 16: TCR-",2836,0,0,0,0
+"harmony_proliferating","Harmony","Proliferating cells","Cluster 28: TCR+",346,346,248,346,346
+"harmony_proliferating","Harmony","Proliferating cells","Cluster 28: TCR-",43,0,0,0,0
+"sct_cca_nk","SCT-CCA","NK cells","Annotated T, TCR+ reference",7979,7979,6631,7979,7979
+"sct_cca_nk","SCT-CCA","NK cells","Cluster 11: TCR+",1943,1943,1753,1943,1943
+"sct_cca_nk","SCT-CCA","NK cells","Cluster 11: TCR-",2630,0,0,0,0

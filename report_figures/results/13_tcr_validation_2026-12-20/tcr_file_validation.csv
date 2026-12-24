@@ -1,0 +1,9 @@
+"sample_id","library_id","source_file","contigs_in_file","non_cell_contigs","unique_contig_barcodes","chain_types","file_sample_tags","matched_qc_barcodes","unmatched_qc_barcodes"
+"1916","1916-Count","data/mouse_multimodal/Batch01/1916-Count/outs/per_sample_outs/1916-Count/vdj_t/filtered_contig_annotations.csv",2715,0,1394,"TRA;TRB","1916-Count",1161,233
+"1992","1992-Count","data/mouse_multimodal/Batch01/1992-Count/outs/per_sample_outs/1992-Count/vdj_t/filtered_contig_annotations.csv",3222,0,1692,"TRA;TRB","1992-Count",1320,372
+"1993","1993-Count","data/mouse_multimodal/Batch01/1993-Count/outs/per_sample_outs/1993-Count/vdj_t/filtered_contig_annotations.csv",1213,0,639,"TRA;TRB","1993-Count",562,77
+"1996","1996-Count","data/mouse_multimodal/Batch01/1996-Count/outs/per_sample_outs/1996-Count/vdj_t/filtered_contig_annotations.csv",5589,0,2749,"TRA;TRB","1996-Count",2309,440
+"2010","2010-Count","data/mouse_multimodal/Batch01/2010-Count/outs/per_sample_outs/2010-Count/vdj_t/filtered_contig_annotations.csv",3141,0,1582,"TRA;TRB","2010-Count",1377,205
+"2012","2012-Count","data/mouse_multimodal/Batch01/2012-Count/outs/per_sample_outs/2012-Count/vdj_t/filtered_contig_annotations.csv",2778,0,1473,"TRA;TRB","2012-Count",1323,150
+"2141","2141-Count","data/mouse_multimodal/Batch01/2141-Count/outs/per_sample_outs/2141-Count/vdj_t/filtered_contig_annotations.csv",3330,0,1781,"TRA;TRB","2141-Count",1471,310
+"2161","2161-Count","data/mouse_multimodal/Batch01/2161-Count/outs/per_sample_outs/2161-Count/vdj_t/filtered_contig_annotations.csv",2518,0,1269,"TRA;TRB","2161-Count",1066,203

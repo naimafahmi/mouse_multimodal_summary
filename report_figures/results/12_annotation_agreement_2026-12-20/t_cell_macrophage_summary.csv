@@ -1,0 +1,3 @@
+"major_cell_type","cells_called_by_at_least_one_method","unanimously_called_by_all_three","discordant_cells_with_at_least_one_call","percent_unanimous_of_union"
+"T cells",13526,10068,3458,74.4344225935236
+"Macrophages",31847,21359,10488,67.0675416836751

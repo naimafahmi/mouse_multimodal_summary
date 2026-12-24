@@ -1,0 +1,41 @@
+"cluster","singler_label","singler_pruned_label","singler_delta_next"
+"0","Macrophages","Macrophages",0.253448813046876
+"1","B cells","B cells",0.135356736565745
+"10","Monocytes","Monocytes",0.338857528147241
+"11","Macrophages","Macrophages",0.268508708835143
+"12","T cells","T cells",0.689054881437046
+"13","Endothelial cells","Endothelial cells",0.0622434031000511
+"14","Macrophages","Macrophages",0.0429888497110364
+"15","Endothelial cells","Endothelial cells",0.0524909025782294
+"16","Macrophages","Macrophages",0.0542164242114835
+"17","Macrophages","Macrophages",0.0818386473940069
+"18","T cells","T cells",0.188757255415123
+"19","NK cells","NK cells",0.0556516204518183
+"2","Granulocytes","Granulocytes",0.264021773485313
+"20","Endothelial cells","Endothelial cells",0.326117898588921
+"21","Macrophages","Macrophages",0.146865856121352
+"22","Fibroblasts","Fibroblasts",0.602430972692383
+"23","Monocytes","Monocytes",0.0585261435327493
+"24","Endothelial cells","Endothelial cells",0.058860708108662
+"25","B cells","B cells",0.117560137380765
+"26","Endothelial cells","Endothelial cells",0.30434412751298
+"27","Macrophages","Macrophages",0.0628274318089697
+"28","T cells","T cells",0.645864285725097
+"29","B cells","B cells",0.102356127397451
+"3","Endothelial cells","Endothelial cells",0.264987340405935
+"30","Macrophages","Macrophages",0.267216161081224
+"31","T cells","T cells",0.0659252322563604
+"32","T cells","T cells",0.329624677373552
+"33","Macrophages","Macrophages",0.0923023913353107
+"34","B cells","B cells",0.126621052760477
+"35","Macrophages","Macrophages",0.181320503150877
+"36","B cells","B cells",0.44274545804128
+"37","Epithelial cells","Epithelial cells",0.0965139692750906
+"38","Endothelial cells","Endothelial cells",0.0897089078389612
+"39","B cells","B cells",0.115450957843653
+"4","Endothelial cells","Endothelial cells",0.13357788760896
+"5","Macrophages","Macrophages",0.151714322476176
+"6","T cells","T cells",0.0632420732893372
+"7","Granulocytes","Granulocytes",0.534750677744998
+"8","Macrophages","Macrophages",0.0135805072733139
+"9","Macrophages","Macrophages",0.155427381314995

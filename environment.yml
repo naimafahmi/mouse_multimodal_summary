@@ -1,0 +1,20 @@
+name: mouse-lung-scrna
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.4
+  - r-seurat=5.3
+  - bioconductor-scdblfinder=1.20.2
+  - bioconductor-ucell=2.10.1
+  - r-harmony
+  - r-data.table
+  - r-ggplot2
+  - r-patchwork
+  - r-pheatmap
+  - bioconductor-rhdf5
+  - r-hdf5r
+  - bioconductor-singler=2.8.0
+  - bioconductor-celldex=1.16.0
+  - python=3.11
+  - pyarrow

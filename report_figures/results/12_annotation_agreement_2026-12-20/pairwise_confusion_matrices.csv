@@ -1,0 +1,676 @@
+"method_a_label","method_b_label","cells","method_a","method_b","row_normalized_percent"
+"B cells","B cells",13034,"PCA","Harmony",99.7169306097468
+"Dendritic cells","B cells",0,"PCA","Harmony",0
+"Endothelial cells","B cells",0,"PCA","Harmony",0
+"Epithelial cells","B cells",9,"PCA","Harmony",0.0296042893325877
+"Erythroid cells","B cells",0,"PCA","Harmony",0
+"Fibroblasts","B cells",0,"PCA","Harmony",0
+"Macrophages","B cells",6,"PCA","Harmony",0.0242248062015504
+"Monocytes","B cells",0,"PCA","Harmony",0
+"Neutrophils","B cells",3,"PCA","Harmony",0.0252759288903867
+"NK cells","B cells",1,"PCA","Harmony",0.0401445202729827
+"Plasma cells","B cells",15,"PCA","Harmony",6.57894736842105
+"Platelets/megakaryocytes","B cells",0,"PCA","Harmony",0
+"Proliferating cells","B cells",0,"PCA","Harmony",0
+"T cells","B cells",1,"PCA","Harmony",0.00780396441392227
+"Unresolved","B cells",46,"PCA","Harmony",2.92993630573248
+"B cells","Dendritic cells",1,"PCA","Harmony",0.00765052406089817
+"Dendritic cells","Dendritic cells",2018,"PCA","Harmony",87.9302832244009
+"Endothelial cells","Dendritic cells",2,"PCA","Harmony",0.016389412439564
+"Epithelial cells","Dendritic cells",49,"PCA","Harmony",0.161178908588533
+"Erythroid cells","Dendritic cells",0,"PCA","Harmony",0
+"Fibroblasts","Dendritic cells",0,"PCA","Harmony",0
+"Macrophages","Dendritic cells",104,"PCA","Harmony",0.419896640826873
+"Monocytes","Dendritic cells",14,"PCA","Harmony",0.363070539419087
+"Neutrophils","Dendritic cells",1,"PCA","Harmony",0.00842530963012891
+"NK cells","Dendritic cells",0,"PCA","Harmony",0
+"Plasma cells","Dendritic cells",0,"PCA","Harmony",0
+"Platelets/megakaryocytes","Dendritic cells",0,"PCA","Harmony",0
+"Proliferating cells","Dendritic cells",0,"PCA","Harmony",0
+"T cells","Dendritic cells",0,"PCA","Harmony",0
+"Unresolved","Dendritic cells",0,"PCA","Harmony",0
+"B cells","Endothelial cells",1,"PCA","Harmony",0.00765052406089817
+"Dendritic cells","Endothelial cells",0,"PCA","Harmony",0
+"Endothelial cells","Endothelial cells",12030,"PCA","Harmony",98.5823158239777
+"Epithelial cells","Endothelial cells",611,"PCA","Harmony",2.00980230913457
+"Erythroid cells","Endothelial cells",2,"PCA","Harmony",0.141843971631206
+"Fibroblasts","Endothelial cells",10,"PCA","Harmony",0.422119037568594
+"Macrophages","Endothelial cells",40,"PCA","Harmony",0.161498708010336
+"Monocytes","Endothelial cells",0,"PCA","Harmony",0
+"Neutrophils","Endothelial cells",1,"PCA","Harmony",0.00842530963012891
+"NK cells","Endothelial cells",0,"PCA","Harmony",0
+"Plasma cells","Endothelial cells",0,"PCA","Harmony",0
+"Platelets/megakaryocytes","Endothelial cells",0,"PCA","Harmony",0
+"Proliferating cells","Endothelial cells",179,"PCA","Harmony",7.46766791823112
+"T cells","Endothelial cells",4,"PCA","Harmony",0.0312158576556891
+"Unresolved","Endothelial cells",0,"PCA","Harmony",0
+"B cells","Epithelial cells",6,"PCA","Harmony",0.045903144365389
+"Dendritic cells","Epithelial cells",0,"PCA","Harmony",0
+"Endothelial cells","Epithelial cells",153,"PCA","Harmony",1.25379005162665
+"Epithelial cells","Epithelial cells",27132,"PCA","Harmony",89.2470642413079
+"Erythroid cells","Epithelial cells",3,"PCA","Harmony",0.212765957446809
+"Fibroblasts","Epithelial cells",99,"PCA","Harmony",4.17897847192908
+"Macrophages","Epithelial cells",1020,"PCA","Harmony",4.11821705426357
+"Monocytes","Epithelial cells",2,"PCA","Harmony",0.0518672199170125
+"Neutrophils","Epithelial cells",57,"PCA","Harmony",0.480242648917348
+"NK cells","Epithelial cells",0,"PCA","Harmony",0
+"Plasma cells","Epithelial cells",0,"PCA","Harmony",0
+"Platelets/megakaryocytes","Epithelial cells",0,"PCA","Harmony",0
+"Proliferating cells","Epithelial cells",3,"PCA","Harmony",0.125156445556946
+"T cells","Epithelial cells",3,"PCA","Harmony",0.0234118932417668
+"Unresolved","Epithelial cells",1,"PCA","Harmony",0.0636942675159236
+"B cells","Erythroid cells",0,"PCA","Harmony",0
+"Dendritic cells","Erythroid cells",0,"PCA","Harmony",0
+"Endothelial cells","Erythroid cells",0,"PCA","Harmony",0
+"Epithelial cells","Erythroid cells",4,"PCA","Harmony",0.0131574619255946
+"Erythroid cells","Erythroid cells",1379,"PCA","Harmony",97.8014184397163
+"Fibroblasts","Erythroid cells",0,"PCA","Harmony",0
+"Macrophages","Erythroid cells",14,"PCA","Harmony",0.0565245478036176
+"Monocytes","Erythroid cells",0,"PCA","Harmony",0
+"Neutrophils","Erythroid cells",0,"PCA","Harmony",0
+"NK cells","Erythroid cells",0,"PCA","Harmony",0
+"Plasma cells","Erythroid cells",0,"PCA","Harmony",0
+"Platelets/megakaryocytes","Erythroid cells",0,"PCA","Harmony",0
+"Proliferating cells","Erythroid cells",0,"PCA","Harmony",0
+"T cells","Erythroid cells",0,"PCA","Harmony",0
+"Unresolved","Erythroid cells",1,"PCA","Harmony",0.0636942675159236
+"B cells","Fibroblasts",4,"PCA","Harmony",0.0306020962435927
+"Dendritic cells","Fibroblasts",0,"PCA","Harmony",0
+"Endothelial cells","Fibroblasts",8,"PCA","Harmony",0.0655576497582562
+"Epithelial cells","Fibroblasts",29,"PCA","Harmony",0.0953915989605605
+"Erythroid cells","Fibroblasts",1,"PCA","Harmony",0.0709219858156028
+"Fibroblasts","Fibroblasts",2252,"PCA","Harmony",95.0612072604474
+"Macrophages","Fibroblasts",0,"PCA","Harmony",0
+"Monocytes","Fibroblasts",1,"PCA","Harmony",0.0259336099585062
+"Neutrophils","Fibroblasts",0,"PCA","Harmony",0
+"NK cells","Fibroblasts",0,"PCA","Harmony",0
+"Plasma cells","Fibroblasts",0,"PCA","Harmony",0
+"Platelets/megakaryocytes","Fibroblasts",1,"PCA","Harmony",0.29940119760479
+"Proliferating cells","Fibroblasts",0,"PCA","Harmony",0
+"T cells","Fibroblasts",0,"PCA","Harmony",0
+"Unresolved","Fibroblasts",4,"PCA","Harmony",0.254777070063694
+"B cells","Macrophages",3,"PCA","Harmony",0.0229515721826945
+"Dendritic cells","Macrophages",18,"PCA","Harmony",0.784313725490196
+"Endothelial cells","Macrophages",5,"PCA","Harmony",0.0409735310989101
+"Epithelial cells","Macrophages",2188,"PCA","Harmony",7.19713167330022
+"Erythroid cells","Macrophages",0,"PCA","Harmony",0
+"Fibroblasts","Macrophages",4,"PCA","Harmony",0.168847615027438
+"Macrophages","Macrophages",22932,"PCA","Harmony",92.5872093023256
+"Monocytes","Macrophages",12,"PCA","Harmony",0.311203319502075
+"Neutrophils","Macrophages",127,"PCA","Harmony",1.07001432302637
+"NK cells","Macrophages",0,"PCA","Harmony",0
+"Plasma cells","Macrophages",0,"PCA","Harmony",0
+"Platelets/megakaryocytes","Macrophages",18,"PCA","Harmony",5.38922155688623
+"Proliferating cells","Macrophages",20,"PCA","Harmony",0.834376303712975
+"T cells","Macrophages",5,"PCA","Harmony",0.0390198220696114
+"Unresolved","Macrophages",86,"PCA","Harmony",5.47770700636943
+"B cells","Monocytes",0,"PCA","Harmony",0
+"Dendritic cells","Monocytes",11,"PCA","Harmony",0.479302832244009
+"Endothelial cells","Monocytes",0,"PCA","Harmony",0
+"Epithelial cells","Monocytes",9,"PCA","Harmony",0.0296042893325877
+"Erythroid cells","Monocytes",1,"PCA","Harmony",0.0709219858156028
+"Fibroblasts","Monocytes",0,"PCA","Harmony",0
+"Macrophages","Monocytes",169,"PCA","Harmony",0.682332041343669
+"Monocytes","Monocytes",3823,"PCA","Harmony",99.1441908713693
+"Neutrophils","Monocytes",13,"PCA","Harmony",0.109529025191676
+"NK cells","Monocytes",0,"PCA","Harmony",0
+"Plasma cells","Monocytes",0,"PCA","Harmony",0
+"Platelets/megakaryocytes","Monocytes",0,"PCA","Harmony",0
+"Proliferating cells","Monocytes",0,"PCA","Harmony",0
+"T cells","Monocytes",0,"PCA","Harmony",0
+"Unresolved","Monocytes",0,"PCA","Harmony",0
+"B cells","Neutrophils",0,"PCA","Harmony",0
+"Dendritic cells","Neutrophils",0,"PCA","Harmony",0
+"Endothelial cells","Neutrophils",0,"PCA","Harmony",0
+"Epithelial cells","Neutrophils",18,"PCA","Harmony",0.0592085786651755
+"Erythroid cells","Neutrophils",1,"PCA","Harmony",0.0709219858156028
+"Fibroblasts","Neutrophils",0,"PCA","Harmony",0
+"Macrophages","Neutrophils",1,"PCA","Harmony",0.0040374677002584
+"Monocytes","Neutrophils",3,"PCA","Harmony",0.0778008298755187
+"Neutrophils","Neutrophils",11661,"PCA","Harmony",98.2475355969332
+"NK cells","Neutrophils",0,"PCA","Harmony",0
+"Plasma cells","Neutrophils",0,"PCA","Harmony",0
+"Platelets/megakaryocytes","Neutrophils",0,"PCA","Harmony",0
+"Proliferating cells","Neutrophils",0,"PCA","Harmony",0
+"T cells","Neutrophils",0,"PCA","Harmony",0
+"Unresolved","Neutrophils",0,"PCA","Harmony",0
+"B cells","NK cells",1,"PCA","Harmony",0.00765052406089817
+"Dendritic cells","NK cells",0,"PCA","Harmony",0
+"Endothelial cells","NK cells",0,"PCA","Harmony",0
+"Epithelial cells","NK cells",5,"PCA","Harmony",0.0164468274069932
+"Erythroid cells","NK cells",0,"PCA","Harmony",0
+"Fibroblasts","NK cells",0,"PCA","Harmony",0
+"Macrophages","NK cells",0,"PCA","Harmony",0
+"Monocytes","NK cells",0,"PCA","Harmony",0
+"Neutrophils","NK cells",2,"PCA","Harmony",0.0168506192602578
+"NK cells","NK cells",2486,"PCA","Harmony",99.7992773986351
+"Plasma cells","NK cells",1,"PCA","Harmony",0.43859649122807
+"Platelets/megakaryocytes","NK cells",0,"PCA","Harmony",0
+"Proliferating cells","NK cells",0,"PCA","Harmony",0
+"T cells","NK cells",12,"PCA","Harmony",0.0936475729670673
+"Unresolved","NK cells",0,"PCA","Harmony",0
+"B cells","Plasma cells",20,"PCA","Harmony",0.153010481217963
+"Dendritic cells","Plasma cells",0,"PCA","Harmony",0
+"Endothelial cells","Plasma cells",0,"PCA","Harmony",0
+"Epithelial cells","Plasma cells",0,"PCA","Harmony",0
+"Erythroid cells","Plasma cells",0,"PCA","Harmony",0
+"Fibroblasts","Plasma cells",0,"PCA","Harmony",0
+"Macrophages","Plasma cells",0,"PCA","Harmony",0
+"Monocytes","Plasma cells",0,"PCA","Harmony",0
+"Neutrophils","Plasma cells",0,"PCA","Harmony",0
+"NK cells","Plasma cells",0,"PCA","Harmony",0
+"Plasma cells","Plasma cells",210,"PCA","Harmony",92.1052631578947
+"Platelets/megakaryocytes","Plasma cells",0,"PCA","Harmony",0
+"Proliferating cells","Plasma cells",0,"PCA","Harmony",0
+"T cells","Plasma cells",3,"PCA","Harmony",0.0234118932417668
+"Unresolved","Plasma cells",0,"PCA","Harmony",0
+"B cells","Platelets/megakaryocytes",0,"PCA","Harmony",0
+"Dendritic cells","Platelets/megakaryocytes",0,"PCA","Harmony",0
+"Endothelial cells","Platelets/megakaryocytes",0,"PCA","Harmony",0
+"Epithelial cells","Platelets/megakaryocytes",6,"PCA","Harmony",0.0197361928883918
+"Erythroid cells","Platelets/megakaryocytes",0,"PCA","Harmony",0
+"Fibroblasts","Platelets/megakaryocytes",1,"PCA","Harmony",0.0422119037568594
+"Macrophages","Platelets/megakaryocytes",393,"PCA","Harmony",1.58672480620155
+"Monocytes","Platelets/megakaryocytes",0,"PCA","Harmony",0
+"Neutrophils","Platelets/megakaryocytes",1,"PCA","Harmony",0.00842530963012891
+"NK cells","Platelets/megakaryocytes",0,"PCA","Harmony",0
+"Plasma cells","Platelets/megakaryocytes",0,"PCA","Harmony",0
+"Platelets/megakaryocytes","Platelets/megakaryocytes",315,"PCA","Harmony",94.311377245509
+"Proliferating cells","Platelets/megakaryocytes",1,"PCA","Harmony",0.0417188151856487
+"T cells","Platelets/megakaryocytes",0,"PCA","Harmony",0
+"Unresolved","Platelets/megakaryocytes",0,"PCA","Harmony",0
+"B cells","Proliferating cells",1,"PCA","Harmony",0.00765052406089817
+"Dendritic cells","Proliferating cells",247,"PCA","Harmony",10.7625272331155
+"Endothelial cells","Proliferating cells",3,"PCA","Harmony",0.0245841186593461
+"Epithelial cells","Proliferating cells",294,"PCA","Harmony",0.9670734515312
+"Erythroid cells","Proliferating cells",0,"PCA","Harmony",0
+"Fibroblasts","Proliferating cells",2,"PCA","Harmony",0.0844238075137189
+"Macrophages","Proliferating cells",66,"PCA","Harmony",0.266472868217054
+"Monocytes","Proliferating cells",0,"PCA","Harmony",0
+"Neutrophils","Proliferating cells",2,"PCA","Harmony",0.0168506192602578
+"NK cells","Proliferating cells",0,"PCA","Harmony",0
+"Plasma cells","Proliferating cells",0,"PCA","Harmony",0
+"Platelets/megakaryocytes","Proliferating cells",0,"PCA","Harmony",0
+"Proliferating cells","Proliferating cells",2194,"PCA","Harmony",91.5310805173133
+"T cells","Proliferating cells",433,"PCA","Harmony",3.37911659122834
+"Unresolved","Proliferating cells",1,"PCA","Harmony",0.0636942675159236
+"B cells","T cells",0,"PCA","Harmony",0
+"Dendritic cells","T cells",1,"PCA","Harmony",0.0435729847494553
+"Endothelial cells","T cells",0,"PCA","Harmony",0
+"Epithelial cells","T cells",44,"PCA","Harmony",0.14473208118154
+"Erythroid cells","T cells",21,"PCA","Harmony",1.48936170212766
+"Fibroblasts","T cells",0,"PCA","Harmony",0
+"Macrophages","T cells",6,"PCA","Harmony",0.0242248062015504
+"Monocytes","T cells",1,"PCA","Harmony",0.0259336099585062
+"Neutrophils","T cells",0,"PCA","Harmony",0
+"NK cells","T cells",4,"PCA","Harmony",0.160578081091931
+"Plasma cells","T cells",2,"PCA","Harmony",0.87719298245614
+"Platelets/megakaryocytes","T cells",0,"PCA","Harmony",0
+"Proliferating cells","T cells",0,"PCA","Harmony",0
+"T cells","T cells",12338,"PCA","Harmony",96.285312938973
+"Unresolved","T cells",19,"PCA","Harmony",1.21019108280255
+"B cells","Unresolved",0,"PCA","Harmony",0
+"Dendritic cells","Unresolved",0,"PCA","Harmony",0
+"Endothelial cells","Unresolved",2,"PCA","Harmony",0.016389412439564
+"Epithelial cells","Unresolved",3,"PCA","Harmony",0.00986809644419591
+"Erythroid cells","Unresolved",2,"PCA","Harmony",0.141843971631206
+"Fibroblasts","Unresolved",1,"PCA","Harmony",0.0422119037568594
+"Macrophages","Unresolved",17,"PCA","Harmony",0.0686369509043928
+"Monocytes","Unresolved",0,"PCA","Harmony",0
+"Neutrophils","Unresolved",1,"PCA","Harmony",0.00842530963012891
+"NK cells","Unresolved",0,"PCA","Harmony",0
+"Plasma cells","Unresolved",0,"PCA","Harmony",0
+"Platelets/megakaryocytes","Unresolved",0,"PCA","Harmony",0
+"Proliferating cells","Unresolved",0,"PCA","Harmony",0
+"T cells","Unresolved",15,"PCA","Harmony",0.117059466208834
+"Unresolved","Unresolved",1412,"PCA","Harmony",89.9363057324841
+"B cells","B cells",12939,"PCA","SCT-CCA",98.9901308239614
+"Dendritic cells","B cells",45,"PCA","SCT-CCA",1.96078431372549
+"Endothelial cells","B cells",17,"PCA","SCT-CCA",0.139310005736294
+"Epithelial cells","B cells",46,"PCA","SCT-CCA",0.151310812144337
+"Erythroid cells","B cells",0,"PCA","SCT-CCA",0
+"Fibroblasts","B cells",3,"PCA","SCT-CCA",0.126635711270578
+"Macrophages","B cells",23,"PCA","SCT-CCA",0.0928617571059431
+"Monocytes","B cells",0,"PCA","SCT-CCA",0
+"Neutrophils","B cells",5,"PCA","SCT-CCA",0.0421265481506445
+"NK cells","B cells",8,"PCA","SCT-CCA",0.321156162183862
+"Plasma cells","B cells",55,"PCA","SCT-CCA",24.1228070175439
+"Platelets/megakaryocytes","B cells",0,"PCA","SCT-CCA",0
+"Proliferating cells","B cells",2,"PCA","SCT-CCA",0.0834376303712974
+"T cells","B cells",21,"PCA","SCT-CCA",0.163883252692368
+"Unresolved","B cells",4,"PCA","SCT-CCA",0.254777070063694
+"B cells","Dendritic cells",24,"PCA","SCT-CCA",0.183612577461556
+"Dendritic cells","Dendritic cells",2137,"PCA","SCT-CCA",93.1154684095861
+"Endothelial cells","Dendritic cells",8,"PCA","SCT-CCA",0.0655576497582562
+"Epithelial cells","Dendritic cells",291,"PCA","SCT-CCA",0.957205355087004
+"Erythroid cells","Dendritic cells",0,"PCA","SCT-CCA",0
+"Fibroblasts","Dendritic cells",0,"PCA","SCT-CCA",0
+"Macrophages","Dendritic cells",466,"PCA","SCT-CCA",1.88145994832041
+"Monocytes","Dendritic cells",64,"PCA","SCT-CCA",1.6597510373444
+"Neutrophils","Dendritic cells",3,"PCA","SCT-CCA",0.0252759288903867
+"NK cells","Dendritic cells",6,"PCA","SCT-CCA",0.240867121637896
+"Plasma cells","Dendritic cells",1,"PCA","SCT-CCA",0.43859649122807
+"Platelets/megakaryocytes","Dendritic cells",0,"PCA","SCT-CCA",0
+"Proliferating cells","Dendritic cells",114,"PCA","SCT-CCA",4.75594493116396
+"T cells","Dendritic cells",114,"PCA","SCT-CCA",0.889651943187139
+"Unresolved","Dendritic cells",1,"PCA","SCT-CCA",0.0636942675159236
+"B cells","Endothelial cells",7,"PCA","SCT-CCA",0.0535536684262872
+"Dendritic cells","Endothelial cells",1,"PCA","SCT-CCA",0.0435729847494553
+"Endothelial cells","Endothelial cells",11478,"PCA","SCT-CCA",94.058837990658
+"Epithelial cells","Endothelial cells",1114,"PCA","SCT-CCA",3.66435314627808
+"Erythroid cells","Endothelial cells",0,"PCA","SCT-CCA",0
+"Fibroblasts","Endothelial cells",138,"PCA","SCT-CCA",5.8252427184466
+"Macrophages","Endothelial cells",19,"PCA","SCT-CCA",0.0767118863049096
+"Monocytes","Endothelial cells",1,"PCA","SCT-CCA",0.0259336099585062
+"Neutrophils","Endothelial cells",91,"PCA","SCT-CCA",0.766703176341731
+"NK cells","Endothelial cells",1,"PCA","SCT-CCA",0.0401445202729827
+"Plasma cells","Endothelial cells",0,"PCA","SCT-CCA",0
+"Platelets/megakaryocytes","Endothelial cells",3,"PCA","SCT-CCA",0.898203592814371
+"Proliferating cells","Endothelial cells",192,"PCA","SCT-CCA",8.01001251564456
+"T cells","Endothelial cells",5,"PCA","SCT-CCA",0.0390198220696114
+"Unresolved","Endothelial cells",0,"PCA","SCT-CCA",0
+"B cells","Epithelial cells",61,"PCA","SCT-CCA",0.466681967714788
+"Dendritic cells","Epithelial cells",29,"PCA","SCT-CCA",1.2636165577342
+"Endothelial cells","Epithelial cells",616,"PCA","SCT-CCA",5.04793903138573
+"Epithelial cells","Epithelial cells",26406,"PCA","SCT-CCA",86.8589849018124
+"Erythroid cells","Epithelial cells",3,"PCA","SCT-CCA",0.212765957446809
+"Fibroblasts","Epithelial cells",211,"PCA","SCT-CCA",8.90671169269734
+"Macrophages","Epithelial cells",1668,"PCA","SCT-CCA",6.73449612403101
+"Monocytes","Epithelial cells",10,"PCA","SCT-CCA",0.259336099585062
+"Neutrophils","Epithelial cells",151,"PCA","SCT-CCA",1.27222175414947
+"NK cells","Epithelial cells",2,"PCA","SCT-CCA",0.0802890405459655
+"Plasma cells","Epithelial cells",4,"PCA","SCT-CCA",1.75438596491228
+"Platelets/megakaryocytes","Epithelial cells",83,"PCA","SCT-CCA",24.8502994011976
+"Proliferating cells","Epithelial cells",115,"PCA","SCT-CCA",4.7976637463496
+"T cells","Epithelial cells",39,"PCA","SCT-CCA",0.304354612142969
+"Unresolved","Epithelial cells",8,"PCA","SCT-CCA",0.509554140127389
+"B cells","Erythroid cells",0,"PCA","SCT-CCA",0
+"Dendritic cells","Erythroid cells",5,"PCA","SCT-CCA",0.217864923747277
+"Endothelial cells","Erythroid cells",12,"PCA","SCT-CCA",0.0983364746373842
+"Epithelial cells","Erythroid cells",36,"PCA","SCT-CCA",0.118417157330351
+"Erythroid cells","Erythroid cells",1405,"PCA","SCT-CCA",99.645390070922
+"Fibroblasts","Erythroid cells",5,"PCA","SCT-CCA",0.211059518784297
+"Macrophages","Erythroid cells",28,"PCA","SCT-CCA",0.113049095607235
+"Monocytes","Erythroid cells",2,"PCA","SCT-CCA",0.0518672199170125
+"Neutrophils","Erythroid cells",5,"PCA","SCT-CCA",0.0421265481506445
+"NK cells","Erythroid cells",14,"PCA","SCT-CCA",0.562023283821758
+"Plasma cells","Erythroid cells",0,"PCA","SCT-CCA",0
+"Platelets/megakaryocytes","Erythroid cells",1,"PCA","SCT-CCA",0.29940119760479
+"Proliferating cells","Erythroid cells",6,"PCA","SCT-CCA",0.250312891113892
+"T cells","Erythroid cells",21,"PCA","SCT-CCA",0.163883252692368
+"Unresolved","Erythroid cells",45,"PCA","SCT-CCA",2.86624203821656
+"B cells","Fibroblasts",0,"PCA","SCT-CCA",0
+"Dendritic cells","Fibroblasts",0,"PCA","SCT-CCA",0
+"Endothelial cells","Fibroblasts",6,"PCA","SCT-CCA",0.0491682373186921
+"Epithelial cells","Fibroblasts",246,"PCA","SCT-CCA",0.809183908424065
+"Erythroid cells","Fibroblasts",0,"PCA","SCT-CCA",0
+"Fibroblasts","Fibroblasts",1978,"PCA","SCT-CCA",83.495145631068
+"Macrophages","Fibroblasts",2,"PCA","SCT-CCA",0.0080749354005168
+"Monocytes","Fibroblasts",0,"PCA","SCT-CCA",0
+"Neutrophils","Fibroblasts",0,"PCA","SCT-CCA",0
+"NK cells","Fibroblasts",0,"PCA","SCT-CCA",0
+"Plasma cells","Fibroblasts",0,"PCA","SCT-CCA",0
+"Platelets/megakaryocytes","Fibroblasts",1,"PCA","SCT-CCA",0.29940119760479
+"Proliferating cells","Fibroblasts",1,"PCA","SCT-CCA",0.0417188151856487
+"T cells","Fibroblasts",0,"PCA","SCT-CCA",0
+"Unresolved","Fibroblasts",0,"PCA","SCT-CCA",0
+"B cells","Macrophages",3,"PCA","SCT-CCA",0.0229515721826945
+"Dendritic cells","Macrophages",14,"PCA","SCT-CCA",0.610021786492375
+"Endothelial cells","Macrophages",32,"PCA","SCT-CCA",0.262230599033025
+"Epithelial cells","Macrophages",1646,"PCA","SCT-CCA",5.41429558238216
+"Erythroid cells","Macrophages",0,"PCA","SCT-CCA",0
+"Fibroblasts","Macrophages",14,"PCA","SCT-CCA",0.590966652596032
+"Macrophages","Macrophages",21818,"PCA","SCT-CCA",88.0894702842377
+"Monocytes","Macrophages",65,"PCA","SCT-CCA",1.6856846473029
+"Neutrophils","Macrophages",2951,"PCA","SCT-CCA",24.8630887185104
+"NK cells","Macrophages",0,"PCA","SCT-CCA",0
+"Plasma cells","Macrophages",0,"PCA","SCT-CCA",0
+"Platelets/megakaryocytes","Macrophages",24,"PCA","SCT-CCA",7.18562874251497
+"Proliferating cells","Macrophages",886,"PCA","SCT-CCA",36.9628702544848
+"T cells","Macrophages",6,"PCA","SCT-CCA",0.0468237864835336
+"Unresolved","Macrophages",95,"PCA","SCT-CCA",6.05095541401274
+"B cells","Monocytes",0,"PCA","SCT-CCA",0
+"Dendritic cells","Monocytes",21,"PCA","SCT-CCA",0.915032679738562
+"Endothelial cells","Monocytes",0,"PCA","SCT-CCA",0
+"Epithelial cells","Monocytes",4,"PCA","SCT-CCA",0.0131574619255946
+"Erythroid cells","Monocytes",0,"PCA","SCT-CCA",0
+"Fibroblasts","Monocytes",3,"PCA","SCT-CCA",0.126635711270578
+"Macrophages","Monocytes",160,"PCA","SCT-CCA",0.645994832041344
+"Monocytes","Monocytes",3443,"PCA","SCT-CCA",89.2894190871369
+"Neutrophils","Monocytes",172,"PCA","SCT-CCA",1.44915325638217
+"NK cells","Monocytes",0,"PCA","SCT-CCA",0
+"Plasma cells","Monocytes",0,"PCA","SCT-CCA",0
+"Platelets/megakaryocytes","Monocytes",0,"PCA","SCT-CCA",0
+"Proliferating cells","Monocytes",1,"PCA","SCT-CCA",0.0417188151856487
+"T cells","Monocytes",0,"PCA","SCT-CCA",0
+"Unresolved","Monocytes",0,"PCA","SCT-CCA",0
+"B cells","Neutrophils",0,"PCA","SCT-CCA",0
+"Dendritic cells","Neutrophils",1,"PCA","SCT-CCA",0.0435729847494553
+"Endothelial cells","Neutrophils",2,"PCA","SCT-CCA",0.016389412439564
+"Epithelial cells","Neutrophils",57,"PCA","SCT-CCA",0.187493832439722
+"Erythroid cells","Neutrophils",1,"PCA","SCT-CCA",0.0709219858156028
+"Fibroblasts","Neutrophils",2,"PCA","SCT-CCA",0.0844238075137189
+"Macrophages","Neutrophils",37,"PCA","SCT-CCA",0.149386304909561
+"Monocytes","Neutrophils",21,"PCA","SCT-CCA",0.544605809128631
+"Neutrophils","Neutrophils",6738,"PCA","SCT-CCA",56.7697362878086
+"NK cells","Neutrophils",2,"PCA","SCT-CCA",0.0802890405459655
+"Plasma cells","Neutrophils",0,"PCA","SCT-CCA",0
+"Platelets/megakaryocytes","Neutrophils",0,"PCA","SCT-CCA",0
+"Proliferating cells","Neutrophils",4,"PCA","SCT-CCA",0.166875260742595
+"T cells","Neutrophils",0,"PCA","SCT-CCA",0
+"Unresolved","Neutrophils",0,"PCA","SCT-CCA",0
+"B cells","NK cells",0,"PCA","SCT-CCA",0
+"Dendritic cells","NK cells",0,"PCA","SCT-CCA",0
+"Endothelial cells","NK cells",3,"PCA","SCT-CCA",0.0245841186593461
+"Epithelial cells","NK cells",3,"PCA","SCT-CCA",0.00986809644419591
+"Erythroid cells","NK cells",0,"PCA","SCT-CCA",0
+"Fibroblasts","NK cells",1,"PCA","SCT-CCA",0.0422119037568594
+"Macrophages","NK cells",2,"PCA","SCT-CCA",0.0080749354005168
+"Monocytes","NK cells",1,"PCA","SCT-CCA",0.0259336099585062
+"Neutrophils","NK cells",0,"PCA","SCT-CCA",0
+"NK cells","NK cells",2438,"PCA","SCT-CCA",97.8723404255319
+"Plasma cells","NK cells",1,"PCA","SCT-CCA",0.43859649122807
+"Platelets/megakaryocytes","NK cells",0,"PCA","SCT-CCA",0
+"Proliferating cells","NK cells",0,"PCA","SCT-CCA",0
+"T cells","NK cells",2124,"PCA","SCT-CCA",16.5756204151709
+"Unresolved","NK cells",0,"PCA","SCT-CCA",0
+"B cells","Plasma cells",33,"PCA","SCT-CCA",0.25246729400964
+"Dendritic cells","Plasma cells",0,"PCA","SCT-CCA",0
+"Endothelial cells","Plasma cells",0,"PCA","SCT-CCA",0
+"Epithelial cells","Plasma cells",5,"PCA","SCT-CCA",0.0164468274069932
+"Erythroid cells","Plasma cells",0,"PCA","SCT-CCA",0
+"Fibroblasts","Plasma cells",0,"PCA","SCT-CCA",0
+"Macrophages","Plasma cells",0,"PCA","SCT-CCA",0
+"Monocytes","Plasma cells",0,"PCA","SCT-CCA",0
+"Neutrophils","Plasma cells",0,"PCA","SCT-CCA",0
+"NK cells","Plasma cells",0,"PCA","SCT-CCA",0
+"Plasma cells","Plasma cells",160,"PCA","SCT-CCA",70.1754385964912
+"Platelets/megakaryocytes","Plasma cells",0,"PCA","SCT-CCA",0
+"Proliferating cells","Plasma cells",0,"PCA","SCT-CCA",0
+"T cells","Plasma cells",3,"PCA","SCT-CCA",0.0234118932417668
+"Unresolved","Plasma cells",0,"PCA","SCT-CCA",0
+"B cells","Platelets/megakaryocytes",0,"PCA","SCT-CCA",0
+"Dendritic cells","Platelets/megakaryocytes",0,"PCA","SCT-CCA",0
+"Endothelial cells","Platelets/megakaryocytes",1,"PCA","SCT-CCA",0.00819470621978202
+"Epithelial cells","Platelets/megakaryocytes",51,"PCA","SCT-CCA",0.167757639551331
+"Erythroid cells","Platelets/megakaryocytes",0,"PCA","SCT-CCA",0
+"Fibroblasts","Platelets/megakaryocytes",0,"PCA","SCT-CCA",0
+"Macrophages","Platelets/megakaryocytes",2,"PCA","SCT-CCA",0.0080749354005168
+"Monocytes","Platelets/megakaryocytes",1,"PCA","SCT-CCA",0.0259336099585062
+"Neutrophils","Platelets/megakaryocytes",3,"PCA","SCT-CCA",0.0252759288903867
+"NK cells","Platelets/megakaryocytes",0,"PCA","SCT-CCA",0
+"Plasma cells","Platelets/megakaryocytes",0,"PCA","SCT-CCA",0
+"Platelets/megakaryocytes","Platelets/megakaryocytes",222,"PCA","SCT-CCA",66.4670658682635
+"Proliferating cells","Platelets/megakaryocytes",0,"PCA","SCT-CCA",0
+"T cells","Platelets/megakaryocytes",0,"PCA","SCT-CCA",0
+"Unresolved","Platelets/megakaryocytes",0,"PCA","SCT-CCA",0
+"B cells","Proliferating cells",0,"PCA","SCT-CCA",0
+"Dendritic cells","Proliferating cells",0,"PCA","SCT-CCA",0
+"Endothelial cells","Proliferating cells",0,"PCA","SCT-CCA",0
+"Epithelial cells","Proliferating cells",193,"PCA","SCT-CCA",0.634847537909937
+"Erythroid cells","Proliferating cells",0,"PCA","SCT-CCA",0
+"Fibroblasts","Proliferating cells",1,"PCA","SCT-CCA",0.0422119037568594
+"Macrophages","Proliferating cells",4,"PCA","SCT-CCA",0.0161498708010336
+"Monocytes","Proliferating cells",0,"PCA","SCT-CCA",0
+"Neutrophils","Proliferating cells",1,"PCA","SCT-CCA",0.00842530963012891
+"NK cells","Proliferating cells",0,"PCA","SCT-CCA",0
+"Plasma cells","Proliferating cells",0,"PCA","SCT-CCA",0
+"Platelets/megakaryocytes","Proliferating cells",0,"PCA","SCT-CCA",0
+"Proliferating cells","Proliferating cells",1012,"PCA","SCT-CCA",42.2194409678765
+"T cells","Proliferating cells",322,"PCA","SCT-CCA",2.51287654128297
+"Unresolved","Proliferating cells",0,"PCA","SCT-CCA",0
+"B cells","T cells",2,"PCA","SCT-CCA",0.0153010481217963
+"Dendritic cells","T cells",3,"PCA","SCT-CCA",0.130718954248366
+"Endothelial cells","T cells",6,"PCA","SCT-CCA",0.0491682373186921
+"Epithelial cells","T cells",76,"PCA","SCT-CCA",0.249991776586297
+"Erythroid cells","T cells",1,"PCA","SCT-CCA",0.0709219858156028
+"Fibroblasts","T cells",5,"PCA","SCT-CCA",0.211059518784297
+"Macrophages","T cells",12,"PCA","SCT-CCA",0.0484496124031008
+"Monocytes","T cells",3,"PCA","SCT-CCA",0.0778008298755187
+"Neutrophils","T cells",8,"PCA","SCT-CCA",0.0674024770410313
+"NK cells","T cells",15,"PCA","SCT-CCA",0.602167804094741
+"Plasma cells","T cells",7,"PCA","SCT-CCA",3.07017543859649
+"Platelets/megakaryocytes","T cells",0,"PCA","SCT-CCA",0
+"Proliferating cells","T cells",4,"PCA","SCT-CCA",0.166875260742595
+"T cells","T cells",10154,"PCA","SCT-CCA",79.2414546589668
+"Unresolved","T cells",514,"PCA","SCT-CCA",32.7388535031847
+"B cells","Unresolved",2,"PCA","SCT-CCA",0.0153010481217963
+"Dendritic cells","Unresolved",39,"PCA","SCT-CCA",1.69934640522876
+"Endothelial cells","Unresolved",22,"PCA","SCT-CCA",0.180283536835204
+"Epithelial cells","Unresolved",227,"PCA","SCT-CCA",0.746685964277491
+"Erythroid cells","Unresolved",0,"PCA","SCT-CCA",0
+"Fibroblasts","Unresolved",8,"PCA","SCT-CCA",0.337695230054875
+"Macrophages","Unresolved",527,"PCA","SCT-CCA",2.12774547803618
+"Monocytes","Unresolved",245,"PCA","SCT-CCA",6.35373443983402
+"Neutrophils","Unresolved",1741,"PCA","SCT-CCA",14.6684640660544
+"NK cells","Unresolved",5,"PCA","SCT-CCA",0.200722601364914
+"Plasma cells","Unresolved",0,"PCA","SCT-CCA",0
+"Platelets/megakaryocytes","Unresolved",0,"PCA","SCT-CCA",0
+"Proliferating cells","Unresolved",60,"PCA","SCT-CCA",2.50312891113892
+"T cells","Unresolved",5,"PCA","SCT-CCA",0.0390198220696114
+"Unresolved","Unresolved",903,"PCA","SCT-CCA",57.515923566879
+"B cells","B cells",12938,"Harmony","SCT-CCA",98.6504003049943
+"Dendritic cells","B cells",47,"Harmony","SCT-CCA",2.14709913202375
+"Endothelial cells","B cells",14,"Harmony","SCT-CCA",0.108712533002019
+"Epithelial cells","B cells",44,"Harmony","SCT-CCA",0.154499806875241
+"Erythroid cells","B cells",0,"Harmony","SCT-CCA",0
+"Fibroblasts","B cells",5,"Harmony","SCT-CCA",0.217391304347826
+"Macrophages","B cells",27,"Harmony","SCT-CCA",0.106223935793532
+"Monocytes","B cells",0,"Harmony","SCT-CCA",0
+"Neutrophils","B cells",4,"Harmony","SCT-CCA",0.0342348510783978
+"NK cells","B cells",9,"Harmony","SCT-CCA",0.358994814519346
+"Plasma cells","B cells",55,"Harmony","SCT-CCA",23.6051502145923
+"Platelets/megakaryocytes","B cells",0,"Harmony","SCT-CCA",0
+"Proliferating cells","B cells",19,"Harmony","SCT-CCA",0.585877274128893
+"T cells","B cells",6,"Harmony","SCT-CCA",0.048247024766806
+"Unresolved","B cells",0,"Harmony","SCT-CCA",0
+"B cells","Dendritic cells",24,"Harmony","SCT-CCA",0.182996568814335
+"Dendritic cells","Dendritic cells",2003,"Harmony","SCT-CCA",91.5029693924166
+"Endothelial cells","Dendritic cells",8,"Harmony","SCT-CCA",0.0621214474297251
+"Epithelial cells","Dendritic cells",196,"Harmony","SCT-CCA",0.688226412444257
+"Erythroid cells","Dendritic cells",0,"Harmony","SCT-CCA",0
+"Fibroblasts","Dendritic cells",0,"Harmony","SCT-CCA",0
+"Macrophages","Dendritic cells",423,"Harmony","SCT-CCA",1.66417499409867
+"Monocytes","Dendritic cells",85,"Harmony","SCT-CCA",2.11127670144064
+"Neutrophils","Dendritic cells",3,"Harmony","SCT-CCA",0.0256761383087984
+"NK cells","Dendritic cells",8,"Harmony","SCT-CCA",0.319106501794974
+"Plasma cells","Dendritic cells",1,"Harmony","SCT-CCA",0.429184549356223
+"Platelets/megakaryocytes","Dendritic cells",0,"Harmony","SCT-CCA",0
+"Proliferating cells","Dendritic cells",365,"Harmony","SCT-CCA",11.2550107924761
+"T cells","Dendritic cells",112,"Harmony","SCT-CCA",0.90061112898038
+"Unresolved","Dendritic cells",1,"Harmony","SCT-CCA",0.0688231245698555
+"B cells","Endothelial cells",4,"Harmony","SCT-CCA",0.0304994281357225
+"Dendritic cells","Endothelial cells",2,"Harmony","SCT-CCA",0.0913659205116492
+"Endothelial cells","Endothelial cells",12103,"Harmony","SCT-CCA",93.9819847802454
+"Epithelial cells","Endothelial cells",613,"Harmony","SCT-CCA",2.15246321851189
+"Erythroid cells","Endothelial cells",0,"Harmony","SCT-CCA",0
+"Fibroblasts","Endothelial cells",144,"Harmony","SCT-CCA",6.26086956521739
+"Macrophages","Endothelial cells",68,"Harmony","SCT-CCA",0.267526949405933
+"Monocytes","Endothelial cells",2,"Harmony","SCT-CCA",0.0496770988574267
+"Neutrophils","Endothelial cells",76,"Harmony","SCT-CCA",0.650462170489558
+"NK cells","Endothelial cells",2,"Harmony","SCT-CCA",0.0797766254487435
+"Plasma cells","Endothelial cells",0,"Harmony","SCT-CCA",0
+"Platelets/megakaryocytes","Endothelial cells",3,"Harmony","SCT-CCA",0.418410041841004
+"Proliferating cells","Endothelial cells",30,"Harmony","SCT-CCA",0.925069380203515
+"T cells","Endothelial cells",2,"Harmony","SCT-CCA",0.0160823415889353
+"Unresolved","Endothelial cells",1,"Harmony","SCT-CCA",0.0688231245698555
+"B cells","Epithelial cells",65,"Harmony","SCT-CCA",0.49561570720549
+"Dendritic cells","Epithelial cells",27,"Harmony","SCT-CCA",1.23343992690726
+"Endothelial cells","Epithelial cells",646,"Harmony","SCT-CCA",5.0163068799503
+"Epithelial cells","Epithelial cells",26259,"Harmony","SCT-CCA",92.2047824712946
+"Erythroid cells","Epithelial cells",4,"Harmony","SCT-CCA",0.286123032904149
+"Fibroblasts","Epithelial cells",160,"Harmony","SCT-CCA",6.95652173913043
+"Macrophages","Epithelial cells",1637,"Harmony","SCT-CCA",6.44031788496341
+"Monocytes","Epithelial cells",10,"Harmony","SCT-CCA",0.248385494287134
+"Neutrophils","Epithelial cells",126,"Harmony","SCT-CCA",1.07839780896953
+"NK cells","Epithelial cells",4,"Harmony","SCT-CCA",0.159553250897487
+"Plasma cells","Epithelial cells",5,"Harmony","SCT-CCA",2.14592274678112
+"Platelets/megakaryocytes","Epithelial cells",86,"Harmony","SCT-CCA",11.9944211994421
+"Proliferating cells","Epithelial cells",312,"Harmony","SCT-CCA",9.62072155411656
+"T cells","Epithelial cells",57,"Harmony","SCT-CCA",0.458346735284657
+"Unresolved","Epithelial cells",8,"Harmony","SCT-CCA",0.550584996558844
+"B cells","Erythroid cells",43,"Harmony","SCT-CCA",0.327868852459016
+"Dendritic cells","Erythroid cells",3,"Harmony","SCT-CCA",0.137048880767474
+"Endothelial cells","Erythroid cells",14,"Harmony","SCT-CCA",0.108712533002019
+"Epithelial cells","Erythroid cells",32,"Harmony","SCT-CCA",0.112363495909266
+"Erythroid cells","Erythroid cells",1383,"Harmony","SCT-CCA",98.9270386266094
+"Fibroblasts","Erythroid cells",6,"Harmony","SCT-CCA",0.260869565217391
+"Macrophages","Erythroid cells",26,"Harmony","SCT-CCA",0.102289715949327
+"Monocytes","Erythroid cells",3,"Harmony","SCT-CCA",0.0745156482861401
+"Neutrophils","Erythroid cells",5,"Harmony","SCT-CCA",0.0427935638479973
+"NK cells","Erythroid cells",14,"Harmony","SCT-CCA",0.558436378141205
+"Plasma cells","Erythroid cells",0,"Harmony","SCT-CCA",0
+"Platelets/megakaryocytes","Erythroid cells",2,"Harmony","SCT-CCA",0.278940027894003
+"Proliferating cells","Erythroid cells",10,"Harmony","SCT-CCA",0.308356460067838
+"T cells","Erythroid cells",40,"Harmony","SCT-CCA",0.321646831778707
+"Unresolved","Erythroid cells",4,"Harmony","SCT-CCA",0.275292498279422
+"B cells","Fibroblasts",0,"Harmony","SCT-CCA",0
+"Dendritic cells","Fibroblasts",0,"Harmony","SCT-CCA",0
+"Endothelial cells","Fibroblasts",15,"Harmony","SCT-CCA",0.116477713930735
+"Epithelial cells","Fibroblasts",255,"Harmony","SCT-CCA",0.895396608026967
+"Erythroid cells","Fibroblasts",0,"Harmony","SCT-CCA",0
+"Fibroblasts","Fibroblasts",1946,"Harmony","SCT-CCA",84.6086956521739
+"Macrophages","Fibroblasts",13,"Harmony","SCT-CCA",0.0511448579746636
+"Monocytes","Fibroblasts",0,"Harmony","SCT-CCA",0
+"Neutrophils","Fibroblasts",0,"Harmony","SCT-CCA",0
+"NK cells","Fibroblasts",0,"Harmony","SCT-CCA",0
+"Plasma cells","Fibroblasts",0,"Harmony","SCT-CCA",0
+"Platelets/megakaryocytes","Fibroblasts",1,"Harmony","SCT-CCA",0.139470013947001
+"Proliferating cells","Fibroblasts",4,"Harmony","SCT-CCA",0.123342584027135
+"T cells","Fibroblasts",0,"Harmony","SCT-CCA",0
+"Unresolved","Fibroblasts",0,"Harmony","SCT-CCA",0
+"B cells","Macrophages",3,"Harmony","SCT-CCA",0.0228745711017918
+"Dendritic cells","Macrophages",15,"Harmony","SCT-CCA",0.685244403837369
+"Endothelial cells","Macrophages",37,"Harmony","SCT-CCA",0.287311694362479
+"Epithelial cells","Macrophages",601,"Harmony","SCT-CCA",2.11032690754591
+"Erythroid cells","Macrophages",11,"Harmony","SCT-CCA",0.786838340486409
+"Fibroblasts","Macrophages",13,"Harmony","SCT-CCA",0.565217391304348
+"Macrophages","Macrophages",22502,"Harmony","SCT-CCA",88.5278149342985
+"Monocytes","Macrophages",79,"Harmony","SCT-CCA",1.96224540486836
+"Neutrophils","Macrophages",2911,"Harmony","SCT-CCA",24.914412872304
+"NK cells","Macrophages",1,"Harmony","SCT-CCA",0.0398883127243718
+"Plasma cells","Macrophages",0,"Harmony","SCT-CCA",0
+"Platelets/megakaryocytes","Macrophages",370,"Harmony","SCT-CCA",51.6039051603905
+"Proliferating cells","Macrophages",966,"Harmony","SCT-CCA",29.7872340425532
+"T cells","Macrophages",7,"Harmony","SCT-CCA",0.0562881955612737
+"Unresolved","Macrophages",38,"Harmony","SCT-CCA",2.61527873365451
+"B cells","Monocytes",0,"Harmony","SCT-CCA",0
+"Dendritic cells","Monocytes",23,"Harmony","SCT-CCA",1.05070808588397
+"Endothelial cells","Monocytes",0,"Harmony","SCT-CCA",0
+"Epithelial cells","Monocytes",3,"Harmony","SCT-CCA",0.0105340777414937
+"Erythroid cells","Monocytes",0,"Harmony","SCT-CCA",0
+"Fibroblasts","Monocytes",4,"Harmony","SCT-CCA",0.173913043478261
+"Macrophages","Monocytes",40,"Harmony","SCT-CCA",0.157368793768196
+"Monocytes","Monocytes",3562,"Harmony","SCT-CCA",88.474913065077
+"Neutrophils","Monocytes",171,"Harmony","SCT-CCA",1.46353988360151
+"NK cells","Monocytes",0,"Harmony","SCT-CCA",0
+"Plasma cells","Monocytes",0,"Harmony","SCT-CCA",0
+"Platelets/megakaryocytes","Monocytes",0,"Harmony","SCT-CCA",0
+"Proliferating cells","Monocytes",1,"Harmony","SCT-CCA",0.0308356460067838
+"T cells","Monocytes",0,"Harmony","SCT-CCA",0
+"Unresolved","Monocytes",0,"Harmony","SCT-CCA",0
+"B cells","Neutrophils",0,"Harmony","SCT-CCA",0
+"Dendritic cells","Neutrophils",2,"Harmony","SCT-CCA",0.0913659205116492
+"Endothelial cells","Neutrophils",3,"Harmony","SCT-CCA",0.0232955427861469
+"Epithelial cells","Neutrophils",33,"Harmony","SCT-CCA",0.115874855156431
+"Erythroid cells","Neutrophils",0,"Harmony","SCT-CCA",0
+"Fibroblasts","Neutrophils",2,"Harmony","SCT-CCA",0.0869565217391304
+"Macrophages","Neutrophils",63,"Harmony","SCT-CCA",0.247855850184908
+"Monocytes","Neutrophils",22,"Harmony","SCT-CCA",0.546448087431694
+"Neutrophils","Neutrophils",6733,"Harmony","SCT-CCA",57.6258130777131
+"NK cells","Neutrophils",2,"Harmony","SCT-CCA",0.0797766254487435
+"Plasma cells","Neutrophils",0,"Harmony","SCT-CCA",0
+"Platelets/megakaryocytes","Neutrophils",0,"Harmony","SCT-CCA",0
+"Proliferating cells","Neutrophils",5,"Harmony","SCT-CCA",0.154178230033919
+"T cells","Neutrophils",0,"Harmony","SCT-CCA",0
+"Unresolved","Neutrophils",0,"Harmony","SCT-CCA",0
+"B cells","NK cells",0,"Harmony","SCT-CCA",0
+"Dendritic cells","NK cells",1,"Harmony","SCT-CCA",0.0456829602558246
+"Endothelial cells","NK cells",3,"Harmony","SCT-CCA",0.0232955427861469
+"Epithelial cells","NK cells",2,"Harmony","SCT-CCA",0.00702271849432915
+"Erythroid cells","NK cells",0,"Harmony","SCT-CCA",0
+"Fibroblasts","NK cells",1,"Harmony","SCT-CCA",0.0434782608695652
+"Macrophages","NK cells",1,"Harmony","SCT-CCA",0.00393421984420489
+"Monocytes","NK cells",0,"Harmony","SCT-CCA",0
+"Neutrophils","NK cells",0,"Harmony","SCT-CCA",0
+"NK cells","NK cells",2446,"Harmony","SCT-CCA",97.5668129238133
+"Plasma cells","NK cells",1,"Harmony","SCT-CCA",0.429184549356223
+"Platelets/megakaryocytes","NK cells",0,"Harmony","SCT-CCA",0
+"Proliferating cells","NK cells",20,"Harmony","SCT-CCA",0.616712920135677
+"T cells","NK cells",2098,"Harmony","SCT-CCA",16.8703763267932
+"Unresolved","NK cells",0,"Harmony","SCT-CCA",0
+"B cells","Plasma cells",33,"Harmony","SCT-CCA",0.25162028211971
+"Dendritic cells","Plasma cells",0,"Harmony","SCT-CCA",0
+"Endothelial cells","Plasma cells",0,"Harmony","SCT-CCA",0
+"Epithelial cells","Plasma cells",0,"Harmony","SCT-CCA",0
+"Erythroid cells","Plasma cells",0,"Harmony","SCT-CCA",0
+"Fibroblasts","Plasma cells",0,"Harmony","SCT-CCA",0
+"Macrophages","Plasma cells",2,"Harmony","SCT-CCA",0.00786843968840979
+"Monocytes","Plasma cells",0,"Harmony","SCT-CCA",0
+"Neutrophils","Plasma cells",0,"Harmony","SCT-CCA",0
+"NK cells","Plasma cells",0,"Harmony","SCT-CCA",0
+"Plasma cells","Plasma cells",162,"Harmony","SCT-CCA",69.5278969957081
+"Platelets/megakaryocytes","Plasma cells",0,"Harmony","SCT-CCA",0
+"Proliferating cells","Plasma cells",4,"Harmony","SCT-CCA",0.123342584027135
+"T cells","Plasma cells",0,"Harmony","SCT-CCA",0
+"Unresolved","Plasma cells",0,"Harmony","SCT-CCA",0
+"B cells","Platelets/megakaryocytes",0,"Harmony","SCT-CCA",0
+"Dendritic cells","Platelets/megakaryocytes",0,"Harmony","SCT-CCA",0
+"Endothelial cells","Platelets/megakaryocytes",1,"Harmony","SCT-CCA",0.00776518092871564
+"Epithelial cells","Platelets/megakaryocytes",38,"Harmony","SCT-CCA",0.133431651392254
+"Erythroid cells","Platelets/megakaryocytes",0,"Harmony","SCT-CCA",0
+"Fibroblasts","Platelets/megakaryocytes",1,"Harmony","SCT-CCA",0.0434782608695652
+"Macrophages","Platelets/megakaryocytes",8,"Harmony","SCT-CCA",0.0314737587536392
+"Monocytes","Platelets/megakaryocytes",1,"Harmony","SCT-CCA",0.0248385494287134
+"Neutrophils","Platelets/megakaryocytes",3,"Harmony","SCT-CCA",0.0256761383087984
+"NK cells","Platelets/megakaryocytes",0,"Harmony","SCT-CCA",0
+"Plasma cells","Platelets/megakaryocytes",0,"Harmony","SCT-CCA",0
+"Platelets/megakaryocytes","Platelets/megakaryocytes",226,"Harmony","SCT-CCA",31.5202231520223
+"Proliferating cells","Platelets/megakaryocytes",2,"Harmony","SCT-CCA",0.0616712920135677
+"T cells","Platelets/megakaryocytes",0,"Harmony","SCT-CCA",0
+"Unresolved","Platelets/megakaryocytes",0,"Harmony","SCT-CCA",0
+"B cells","Proliferating cells",0,"Harmony","SCT-CCA",0
+"Dendritic cells","Proliferating cells",0,"Harmony","SCT-CCA",0
+"Endothelial cells","Proliferating cells",2,"Harmony","SCT-CCA",0.0155303618574313
+"Epithelial cells","Proliferating cells",156,"Harmony","SCT-CCA",0.547772042557674
+"Erythroid cells","Proliferating cells",0,"Harmony","SCT-CCA",0
+"Fibroblasts","Proliferating cells",1,"Harmony","SCT-CCA",0.0434782608695652
+"Macrophages","Proliferating cells",1,"Harmony","SCT-CCA",0.00393421984420489
+"Monocytes","Proliferating cells",0,"Harmony","SCT-CCA",0
+"Neutrophils","Proliferating cells",1,"Harmony","SCT-CCA",0.00855871276959945
+"NK cells","Proliferating cells",0,"Harmony","SCT-CCA",0
+"Plasma cells","Proliferating cells",0,"Harmony","SCT-CCA",0
+"Platelets/megakaryocytes","Proliferating cells",4,"Harmony","SCT-CCA",0.557880055788006
+"Proliferating cells","Proliferating cells",1368,"Harmony","SCT-CCA",42.1831637372803
+"T cells","Proliferating cells",0,"Harmony","SCT-CCA",0
+"Unresolved","Proliferating cells",0,"Harmony","SCT-CCA",0
+"B cells","T cells",2,"Harmony","SCT-CCA",0.0152497140678612
+"Dendritic cells","T cells",4,"Harmony","SCT-CCA",0.182731841023298
+"Endothelial cells","T cells",8,"Harmony","SCT-CCA",0.0621214474297251
+"Epithelial cells","T cells",54,"Harmony","SCT-CCA",0.189613399346887
+"Erythroid cells","T cells",0,"Harmony","SCT-CCA",0
+"Fibroblasts","T cells",5,"Harmony","SCT-CCA",0.217391304347826
+"Macrophages","T cells",15,"Harmony","SCT-CCA",0.0590132976630734
+"Monocytes","T cells",3,"Harmony","SCT-CCA",0.0745156482861401
+"Neutrophils","T cells",6,"Harmony","SCT-CCA",0.0513522766175967
+"NK cells","T cells",14,"Harmony","SCT-CCA",0.558436378141205
+"Plasma cells","T cells",9,"Harmony","SCT-CCA",3.86266094420601
+"Platelets/megakaryocytes","T cells",0,"Harmony","SCT-CCA",0
+"Proliferating cells","T cells",72,"Harmony","SCT-CCA",2.22016651248844
+"T cells","T cells",10110,"Harmony","SCT-CCA",81.2962367320682
+"Unresolved","T cells",508,"Harmony","SCT-CCA",34.9621472814866
+"B cells","Unresolved",3,"Harmony","SCT-CCA",0.0228745711017918
+"Dendritic cells","Unresolved",62,"Harmony","SCT-CCA",2.83234353586112
+"Endothelial cells","Unresolved",24,"Harmony","SCT-CCA",0.186364342289175
+"Epithelial cells","Unresolved",193,"Harmony","SCT-CCA",0.677692334702763
+"Erythroid cells","Unresolved",0,"Harmony","SCT-CCA",0
+"Fibroblasts","Unresolved",12,"Harmony","SCT-CCA",0.521739130434783
+"Macrophages","Unresolved",592,"Harmony","SCT-CCA",2.3290581477693
+"Monocytes","Unresolved",259,"Harmony","SCT-CCA",6.43318430203676
+"Neutrophils","Unresolved",1645,"Harmony","SCT-CCA",14.0790825059911
+"NK cells","Unresolved",7,"Harmony","SCT-CCA",0.279218189070602
+"Plasma cells","Unresolved",0,"Harmony","SCT-CCA",0
+"Platelets/megakaryocytes","Unresolved",25,"Harmony","SCT-CCA",3.48675034867503
+"Proliferating cells","Unresolved",65,"Harmony","SCT-CCA",2.00431699044095
+"T cells","Unresolved",4,"Harmony","SCT-CCA",0.0321646831778707
+"Unresolved","Unresolved",893,"Harmony","SCT-CCA",61.4590502408809

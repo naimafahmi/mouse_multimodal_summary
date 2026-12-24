@@ -1,0 +1,74 @@
+"major_cell_type","method","alternative_label","annotation_entries"
+"T cells","PCA","Unresolved",514
+"T cells","PCA","Epithelial cells",102
+"T cells","PCA","Erythroid cells",21
+"T cells","PCA","NK cells",18
+"T cells","PCA","Macrophages",15
+"T cells","PCA","Plasma cells",9
+"T cells","PCA","Neutrophils",8
+"T cells","PCA","Endothelial cells",6
+"T cells","PCA","Fibroblasts",5
+"T cells","PCA","Dendritic cells",4
+"T cells","PCA","Monocytes",4
+"T cells","PCA","Proliferating cells",4
+"T cells","PCA","B cells",2
+"T cells","Harmony","Unresolved",510
+"T cells","Harmony","Proliferating cells",440
+"T cells","Harmony","Epithelial cells",54
+"T cells","Harmony","NK cells",26
+"T cells","Harmony","Macrophages",20
+"T cells","Harmony","Plasma cells",10
+"T cells","Harmony","Endothelial cells",9
+"T cells","Harmony","Neutrophils",6
+"T cells","Harmony","Fibroblasts",5
+"T cells","Harmony","Dendritic cells",4
+"T cells","Harmony","B cells",3
+"T cells","Harmony","Monocytes",3
+"T cells","SCT-CCA","NK cells",2128
+"T cells","SCT-CCA","Proliferating cells",322
+"T cells","SCT-CCA","Dendritic cells",121
+"T cells","SCT-CCA","Epithelial cells",60
+"T cells","SCT-CCA","Erythroid cells",41
+"T cells","SCT-CCA","B cells",23
+"T cells","SCT-CCA","Macrophages",8
+"T cells","SCT-CCA","Endothelial cells",5
+"T cells","SCT-CCA","Unresolved",5
+"T cells","SCT-CCA","Plasma cells",3
+"Macrophages","PCA","Neutrophils",3041
+"Macrophages","PCA","Epithelial cells",2827
+"Macrophages","PCA","Proliferating cells",890
+"Macrophages","PCA","Unresolved",123
+"Macrophages","PCA","Monocytes",74
+"Macrophages","PCA","Endothelial cells",35
+"Macrophages","PCA","Dendritic cells",31
+"Macrophages","PCA","Platelets/megakaryocytes",24
+"Macrophages","PCA","Fibroblasts",18
+"Macrophages","PCA","T cells",10
+"Macrophages","PCA","B cells",6
+"Macrophages","Harmony","Neutrophils",2912
+"Macrophages","Harmony","Epithelial cells",1608
+"Macrophages","Harmony","Proliferating cells",978
+"Macrophages","Harmony","Platelets/megakaryocytes",400
+"Macrophages","Harmony","Monocytes",239
+"Macrophages","Harmony","Dendritic cells",115
+"Macrophages","Harmony","Endothelial cells",74
+"Macrophages","Harmony","Unresolved",53
+"Macrophages","Harmony","Erythroid cells",14
+"Macrophages","Harmony","Fibroblasts",13
+"Macrophages","Harmony","T cells",13
+"Macrophages","Harmony","B cells",9
+"Macrophages","Harmony","NK cells",1
+"Macrophages","SCT-CCA","Epithelial cells",2663
+"Macrophages","SCT-CCA","Unresolved",681
+"Macrophages","SCT-CCA","Dendritic cells",522
+"Macrophages","SCT-CCA","Monocytes",165
+"Macrophages","SCT-CCA","Endothelial cells",78
+"Macrophages","SCT-CCA","Neutrophils",65
+"Macrophages","SCT-CCA","B cells",34
+"Macrophages","SCT-CCA","Erythroid cells",31
+"Macrophages","SCT-CCA","T cells",20
+"Macrophages","SCT-CCA","Fibroblasts",15
+"Macrophages","SCT-CCA","Platelets/megakaryocytes",10
+"Macrophages","SCT-CCA","Proliferating cells",5
+"Macrophages","SCT-CCA","NK cells",2
+"Macrophages","SCT-CCA","Plasma cells",2

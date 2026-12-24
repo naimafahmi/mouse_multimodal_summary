@@ -1,0 +1,46 @@
+"method","major_cell_type","cells","percent_of_all_cells"
+"Harmony","B cells",13115,10.7433074478194
+"PCA","B cells",13071,10.7072643271405
+"SCT_CCA","B cells",13168,10.7867230250008
+"Harmony","Dendritic cells",2189,1.79314525377634
+"PCA","Dendritic cells",2295,1.87997640813919
+"SCT_CCA","Dendritic cells",3229,2.64507356073266
+"Harmony","Endothelial cells",12878,10.5491660932534
+"PCA","Endothelial cells",12203,9.99623185556539
+"SCT_CCA","Endothelial cells",13050,10.6900619286346
+"Harmony","Epithelial cells",28479,23.3289098594318
+"PCA","Epithelial cells",30401,24.9033389036338
+"SCT_CCA","Epithelial cells",29406,24.08827287919
+"Harmony","Erythroid cells",1398,1.14518824338936
+"PCA","Erythroid cells",1410,1.15501818539271
+"SCT_CCA","Erythroid cells",1585,1.29837150627478
+"Harmony","Fibroblasts",2300,1.88407221730725
+"PCA","Fibroblasts",2369,1.94059438382647
+"SCT_CCA","Fibroblasts",2234,1.83000753628887
+"Harmony","Macrophages",25418,20.821455486746
+"PCA","Macrophages",24768,20.2890002948983
+"SCT_CCA","Macrophages",27554,22.5711851633409
+"Harmony","Monocytes",4026,3.2979455421213
+"PCA","Monocytes",3856,3.15868803040729
+"SCT_CCA","Monocytes",3804,3.11609161505947
+"Harmony","Neutrophils",11684,9.57108686392084
+"PCA","Neutrophils",11869,9.72263180313903
+"SCT_CCA","Neutrophils",6865,5.62354598774534
+"Harmony","NK cells",2507,2.0536387168649
+"PCA","NK cells",2491,2.04053212752711
+"SCT_CCA","NK cells",4573,3.74602706510698
+"Harmony","Plasma cells",233,0.190864707231561
+"PCA","Plasma cells",228,0.186768898063501
+"SCT_CCA","Plasma cells",201,0.164651528555982
+"Harmony","Platelets/megakaryocytes",717,0.587339034699695
+"PCA","Platelets/megakaryocytes",334,0.273600052426357
+"SCT_CCA","Platelets/megakaryocytes",280,0.229365313411318
+"Harmony","Proliferating cells",3243,2.65654182640322
+"PCA","Proliferating cells",2397,1.9635309151676
+"SCT_CCA","Proliferating cells",1533,1.25577509092696
+"Harmony","T cells",12436,10.1870965627969
+"PCA","T cells",12814,10.4967397359022
+"SCT_CCA","T cells",10810,8.85513942134408
+"Harmony","Unresolved",1453,1.19024214423802
+"PCA","Unresolved",1570,1.2860840787706
+"SCT_CCA","Unresolved",3784,3.09970837838723

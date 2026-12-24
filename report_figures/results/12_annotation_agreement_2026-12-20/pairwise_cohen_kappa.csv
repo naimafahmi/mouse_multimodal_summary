@@ -1,0 +1,7 @@
+"method_a","method_b","scope","cells","cohen_kappa"
+"PCA","Harmony","All labels",122076,0.934246319851727
+"PCA","Harmony","Biological identities only",117020,0.945234470286746
+"PCA","SCT-CCA","All labels",122076,0.819198194344455
+"PCA","SCT-CCA","Biological identities only",114767,0.860713670515457
+"Harmony","SCT-CCA","All labels",122076,0.83309702815298
+"Harmony","SCT-CCA","Biological identities only",114389,0.875413136374659

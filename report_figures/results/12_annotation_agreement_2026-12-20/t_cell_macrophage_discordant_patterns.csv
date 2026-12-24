@@ -1,0 +1,194 @@
+"major_cell_type","discordant_label_pattern","cells"
+"T cells","PCA: T cells / Harmony: T cells / SCT-CCA: NK cells",2094
+"T cells","PCA: Unresolved / Harmony: Unresolved / SCT-CCA: T cells",495
+"T cells","PCA: T cells / Harmony: Proliferating cells / SCT-CCA: Proliferating cells",322
+"T cells","PCA: T cells / Harmony: T cells / SCT-CCA: Dendritic cells",105
+"T cells","PCA: T cells / Harmony: Proliferating cells / SCT-CCA: T cells",65
+"T cells","PCA: Epithelial cells / Harmony: Epithelial cells / SCT-CCA: T cells",48
+"T cells","PCA: T cells / Harmony: T cells / SCT-CCA: Epithelial cells",36
+"T cells","PCA: Erythroid cells / Harmony: T cells / SCT-CCA: Erythroid cells",20
+"T cells","PCA: T cells / Harmony: Proliferating cells / SCT-CCA: NK cells",20
+"T cells","PCA: T cells / Harmony: T cells / SCT-CCA: Erythroid cells",20
+"T cells","PCA: Unresolved / Harmony: T cells / SCT-CCA: T cells",19
+"T cells","PCA: Epithelial cells / Harmony: T cells / SCT-CCA: T cells",18
+"T cells","PCA: Epithelial cells / Harmony: T cells / SCT-CCA: Epithelial cells",17
+"T cells","PCA: T cells / Harmony: Proliferating cells / SCT-CCA: B cells",16
+"T cells","PCA: NK cells / Harmony: NK cells / SCT-CCA: T cells",14
+"T cells","PCA: T cells / Harmony: Unresolved / SCT-CCA: T cells",13
+"T cells","PCA: T cells / Harmony: NK cells / SCT-CCA: NK cells",10
+"T cells","PCA: Epithelial cells / Harmony: T cells / SCT-CCA: Dendritic cells",7
+"T cells","PCA: Macrophages / Harmony: Macrophages / SCT-CCA: T cells",7
+"T cells","PCA: Plasma cells / Harmony: Plasma cells / SCT-CCA: T cells",7
+"T cells","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: T cells",6
+"T cells","PCA: Neutrophils / Harmony: Neutrophils / SCT-CCA: T cells",6
+"T cells","PCA: T cells / Harmony: Proliferating cells / SCT-CCA: Dendritic cells",6
+"T cells","PCA: Endothelial cells / Harmony: Endothelial cells / SCT-CCA: T cells",5
+"T cells","PCA: Fibroblasts / Harmony: Fibroblasts / SCT-CCA: T cells",5
+"T cells","PCA: T cells / Harmony: T cells / SCT-CCA: Macrophages",5
+"T cells","PCA: Proliferating cells / Harmony: Proliferating cells / SCT-CCA: T cells",4
+"T cells","PCA: T cells / Harmony: T cells / SCT-CCA: B cells",4
+"T cells","PCA: T cells / Harmony: T cells / SCT-CCA: Unresolved",4
+"T cells","PCA: Dendritic cells / Harmony: Dendritic cells / SCT-CCA: T cells",3
+"T cells","PCA: Epithelial cells / Harmony: Proliferating cells / SCT-CCA: T cells",3
+"T cells","PCA: Macrophages / Harmony: T cells / SCT-CCA: Epithelial cells",3
+"T cells","PCA: Macrophages / Harmony: T cells / SCT-CCA: T cells",3
+"T cells","PCA: Monocytes / Harmony: Monocytes / SCT-CCA: T cells",3
+"T cells","PCA: NK cells / Harmony: T cells / SCT-CCA: NK cells",3
+"T cells","PCA: T cells / Harmony: Endothelial cells / SCT-CCA: T cells",3
+"T cells","PCA: T cells / Harmony: Epithelial cells / SCT-CCA: T cells",3
+"T cells","PCA: T cells / Harmony: Proliferating cells / SCT-CCA: Plasma cells",3
+"T cells","PCA: B cells / Harmony: B cells / SCT-CCA: T cells",2
+"T cells","PCA: Epithelial cells / Harmony: T cells / SCT-CCA: Macrophages",2
+"T cells","PCA: Macrophages / Harmony: Epithelial cells / SCT-CCA: T cells",2
+"T cells","PCA: Neutrophils / Harmony: Macrophages / SCT-CCA: T cells",2
+"T cells","PCA: Plasma cells / Harmony: T cells / SCT-CCA: B cells",2
+"T cells","PCA: T cells / Harmony: Macrophages / SCT-CCA: Dendritic cells",2
+"T cells","PCA: T cells / Harmony: Macrophages / SCT-CCA: Epithelial cells",2
+"T cells","PCA: T cells / Harmony: Plasma cells / SCT-CCA: T cells",2
+"T cells","PCA: T cells / Harmony: T cells / SCT-CCA: Endothelial cells",2
+"T cells","PCA: Dendritic cells / Harmony: T cells / SCT-CCA: Epithelial cells",1
+"T cells","PCA: Endothelial cells / Harmony: Epithelial cells / SCT-CCA: T cells",1
+"T cells","PCA: Epithelial cells / Harmony: Dendritic cells / SCT-CCA: T cells",1
+"T cells","PCA: Erythroid cells / Harmony: T cells / SCT-CCA: T cells",1
+"T cells","PCA: Monocytes / Harmony: T cells / SCT-CCA: NK cells",1
+"T cells","PCA: NK cells / Harmony: T cells / SCT-CCA: T cells",1
+"T cells","PCA: T cells / Harmony: B cells / SCT-CCA: Erythroid cells",1
+"T cells","PCA: T cells / Harmony: Endothelial cells / SCT-CCA: Endothelial cells",1
+"T cells","PCA: T cells / Harmony: Macrophages / SCT-CCA: Macrophages",1
+"T cells","PCA: T cells / Harmony: NK cells / SCT-CCA: Dendritic cells",1
+"T cells","PCA: T cells / Harmony: NK cells / SCT-CCA: Endothelial cells",1
+"T cells","PCA: T cells / Harmony: Plasma cells / SCT-CCA: B cells",1
+"T cells","PCA: T cells / Harmony: Proliferating cells / SCT-CCA: Epithelial cells",1
+"T cells","PCA: T cells / Harmony: Unresolved / SCT-CCA: Endothelial cells",1
+"T cells","PCA: T cells / Harmony: Unresolved / SCT-CCA: Unresolved",1
+"Macrophages","PCA: Neutrophils / Harmony: Neutrophils / SCT-CCA: Macrophages",2902
+"Macrophages","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: Macrophages",1007
+"Macrophages","PCA: Macrophages / Harmony: Epithelial cells / SCT-CCA: Epithelial cells",978
+"Macrophages","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: Epithelial cells",966
+"Macrophages","PCA: Proliferating cells / Harmony: Proliferating cells / SCT-CCA: Macrophages",869
+"Macrophages","PCA: Macrophages / Harmony: Macrophages / SCT-CCA: Epithelial cells",642
+"Macrophages","PCA: Epithelial cells / Harmony: Epithelial cells / SCT-CCA: Macrophages",580
+"Macrophages","PCA: Macrophages / Harmony: Macrophages / SCT-CCA: Unresolved",438
+"Macrophages","PCA: Macrophages / Harmony: Macrophages / SCT-CCA: Dendritic cells",367
+"Macrophages","PCA: Macrophages / Harmony: Platelets/megakaryocytes / SCT-CCA: Macrophages",363
+"Macrophages","PCA: Macrophages / Harmony: Monocytes / SCT-CCA: Monocytes",120
+"Macrophages","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: Unresolved",71
+"Macrophages","PCA: Macrophages / Harmony: Dendritic cells / SCT-CCA: Dendritic cells",69
+"Macrophages","PCA: Monocytes / Harmony: Monocytes / SCT-CCA: Macrophages",61
+"Macrophages","PCA: Unresolved / Harmony: Macrophages / SCT-CCA: Macrophages",58
+"Macrophages","PCA: Macrophages / Harmony: Proliferating cells / SCT-CCA: Macrophages",54
+"Macrophages","PCA: Neutrophils / Harmony: Macrophages / SCT-CCA: Unresolved",48
+"Macrophages","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: Endothelial cells",45
+"Macrophages","PCA: Epithelial cells / Harmony: Proliferating cells / SCT-CCA: Macrophages",38
+"Macrophages","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: Dendritic cells",37
+"Macrophages","PCA: Neutrophils / Harmony: Macrophages / SCT-CCA: Macrophages",37
+"Macrophages","PCA: Unresolved / Harmony: Unresolved / SCT-CCA: Macrophages",36
+"Macrophages","PCA: Macrophages / Harmony: Macrophages / SCT-CCA: Monocytes",35
+"Macrophages","PCA: Macrophages / Harmony: Macrophages / SCT-CCA: Neutrophils",35
+"Macrophages","PCA: Macrophages / Harmony: Endothelial cells / SCT-CCA: Epithelial cells",31
+"Macrophages","PCA: Endothelial cells / Harmony: Endothelial cells / SCT-CCA: Macrophages",30
+"Macrophages","PCA: Unresolved / Harmony: Macrophages / SCT-CCA: Unresolved",28
+"Macrophages","PCA: Macrophages / Harmony: Monocytes / SCT-CCA: Dendritic cells",24
+"Macrophages","PCA: Macrophages / Harmony: Dendritic cells / SCT-CCA: Unresolved",23
+"Macrophages","PCA: Macrophages / Harmony: Macrophages / SCT-CCA: Erythroid cells",23
+"Macrophages","PCA: Macrophages / Harmony: Platelets/megakaryocytes / SCT-CCA: Unresolved",22
+"Macrophages","PCA: Neutrophils / Harmony: Macrophages / SCT-CCA: Epithelial cells",20
+"Macrophages","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: Neutrophils",19
+"Macrophages","PCA: Platelets/megakaryocytes / Harmony: Macrophages / SCT-CCA: Macrophages",18
+"Macrophages","PCA: Macrophages / Harmony: Macrophages / SCT-CCA: B cells",16
+"Macrophages","PCA: Proliferating cells / Harmony: Macrophages / SCT-CCA: Macrophages",16
+"Macrophages","PCA: Macrophages / Harmony: Unresolved / SCT-CCA: Unresolved",15
+"Macrophages","PCA: Macrophages / Harmony: Monocytes / SCT-CCA: Unresolved",14
+"Macrophages","PCA: Dendritic cells / Harmony: Macrophages / SCT-CCA: Dendritic cells",13
+"Macrophages","PCA: Fibroblasts / Harmony: Fibroblasts / SCT-CCA: Macrophages",13
+"Macrophages","PCA: Macrophages / Harmony: Epithelial cells / SCT-CCA: Macrophages",13
+"Macrophages","PCA: Macrophages / Harmony: Epithelial cells / SCT-CCA: Unresolved",12
+"Macrophages","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: B cells",11
+"Macrophages","PCA: Macrophages / Harmony: Erythroid cells / SCT-CCA: Macrophages",11
+"Macrophages","PCA: Neutrophils / Harmony: Macrophages / SCT-CCA: Endothelial cells",11
+"Macrophages","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: Fibroblasts",10
+"Macrophages","PCA: Dendritic cells / Harmony: Dendritic cells / SCT-CCA: Macrophages",9
+"Macrophages","PCA: Macrophages / Harmony: Macrophages / SCT-CCA: Endothelial cells",9
+"Macrophages","PCA: Macrophages / Harmony: Monocytes / SCT-CCA: Macrophages",9
+"Macrophages","PCA: Macrophages / Harmony: Proliferating cells / SCT-CCA: Epithelial cells",9
+"Macrophages","PCA: Neutrophils / Harmony: Macrophages / SCT-CCA: Neutrophils",9
+"Macrophages","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: Platelets/megakaryocytes",8
+"Macrophages","PCA: Epithelial cells / Harmony: Neutrophils / SCT-CCA: Macrophages",8
+"Macrophages","PCA: Macrophages / Harmony: Macrophages / SCT-CCA: T cells",7
+"Macrophages","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: T cells",6
+"Macrophages","PCA: Neutrophils / Harmony: Epithelial cells / SCT-CCA: Macrophages",6
+"Macrophages","PCA: Platelets/megakaryocytes / Harmony: Platelets/megakaryocytes / SCT-CCA: Macrophages",6
+"Macrophages","PCA: Macrophages / Harmony: Dendritic cells / SCT-CCA: Monocytes",5
+"Macrophages","PCA: Macrophages / Harmony: Epithelial cells / SCT-CCA: Endothelial cells",5
+"Macrophages","PCA: Neutrophils / Harmony: Monocytes / SCT-CCA: Macrophages",5
+"Macrophages","PCA: T cells / Harmony: T cells / SCT-CCA: Macrophages",5
+"Macrophages","PCA: Dendritic cells / Harmony: Proliferating cells / SCT-CCA: Macrophages",4
+"Macrophages","PCA: Epithelial cells / Harmony: Monocytes / SCT-CCA: Macrophages",4
+"Macrophages","PCA: Macrophages / Harmony: B cells / SCT-CCA: B cells",4
+"Macrophages","PCA: Macrophages / Harmony: Dendritic cells / SCT-CCA: Macrophages",4
+"Macrophages","PCA: Macrophages / Harmony: Endothelial cells / SCT-CCA: Endothelial cells",4
+"Macrophages","PCA: Macrophages / Harmony: Platelets/megakaryocytes / SCT-CCA: Proliferating cells",4
+"Macrophages","PCA: B cells / Harmony: B cells / SCT-CCA: Macrophages",3
+"Macrophages","PCA: Dendritic cells / Harmony: Macrophages / SCT-CCA: Unresolved",3
+"Macrophages","PCA: Epithelial cells / Harmony: Endothelial cells / SCT-CCA: Macrophages",3
+"Macrophages","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: Erythroid cells",3
+"Macrophages","PCA: Fibroblasts / Harmony: Macrophages / SCT-CCA: Fibroblasts",3
+"Macrophages","PCA: Macrophages / Harmony: Endothelial cells / SCT-CCA: Macrophages",3
+"Macrophages","PCA: Macrophages / Harmony: Epithelial cells / SCT-CCA: B cells",3
+"Macrophages","PCA: Macrophages / Harmony: Proliferating cells / SCT-CCA: Dendritic cells",3
+"Macrophages","PCA: Macrophages / Harmony: T cells / SCT-CCA: Epithelial cells",3
+"Macrophages","PCA: Macrophages / Harmony: T cells / SCT-CCA: T cells",3
+"Macrophages","PCA: Monocytes / Harmony: Macrophages / SCT-CCA: Macrophages",3
+"Macrophages","PCA: Monocytes / Harmony: Macrophages / SCT-CCA: Monocytes",3
+"Macrophages","PCA: Monocytes / Harmony: Macrophages / SCT-CCA: Unresolved",3
+"Macrophages","PCA: B cells / Harmony: Macrophages / SCT-CCA: Dendritic cells",2
+"Macrophages","PCA: Endothelial cells / Harmony: Macrophages / SCT-CCA: Endothelial cells",2
+"Macrophages","PCA: Endothelial cells / Harmony: Macrophages / SCT-CCA: Macrophages",2
+"Macrophages","PCA: Epithelial cells / Harmony: Dendritic cells / SCT-CCA: Macrophages",2
+"Macrophages","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: Monocytes",2
+"Macrophages","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: Plasma cells",2
+"Macrophages","PCA: Epithelial cells / Harmony: T cells / SCT-CCA: Macrophages",2
+"Macrophages","PCA: Macrophages / Harmony: Endothelial cells / SCT-CCA: Unresolved",2
+"Macrophages","PCA: Macrophages / Harmony: Epithelial cells / SCT-CCA: Dendritic cells",2
+"Macrophages","PCA: Macrophages / Harmony: Epithelial cells / SCT-CCA: Erythroid cells",2
+"Macrophages","PCA: Macrophages / Harmony: Epithelial cells / SCT-CCA: Fibroblasts",2
+"Macrophages","PCA: Macrophages / Harmony: Epithelial cells / SCT-CCA: T cells",2
+"Macrophages","PCA: Macrophages / Harmony: Erythroid cells / SCT-CCA: Erythroid cells",2
+"Macrophages","PCA: Macrophages / Harmony: Platelets/megakaryocytes / SCT-CCA: Epithelial cells",2
+"Macrophages","PCA: Macrophages / Harmony: Unresolved / SCT-CCA: Macrophages",2
+"Macrophages","PCA: Neutrophils / Harmony: Macrophages / SCT-CCA: T cells",2
+"Macrophages","PCA: Proliferating cells / Harmony: Macrophages / SCT-CCA: Epithelial cells",2
+"Macrophages","PCA: T cells / Harmony: Macrophages / SCT-CCA: Dendritic cells",2
+"Macrophages","PCA: T cells / Harmony: Macrophages / SCT-CCA: Epithelial cells",2
+"Macrophages","PCA: B cells / Harmony: Macrophages / SCT-CCA: Epithelial cells",1
+"Macrophages","PCA: Dendritic cells / Harmony: Macrophages / SCT-CCA: Epithelial cells",1
+"Macrophages","PCA: Dendritic cells / Harmony: Macrophages / SCT-CCA: Macrophages",1
+"Macrophages","PCA: Endothelial cells / Harmony: Macrophages / SCT-CCA: Epithelial cells",1
+"Macrophages","PCA: Epithelial cells / Harmony: Macrophages / SCT-CCA: Proliferating cells",1
+"Macrophages","PCA: Epithelial cells / Harmony: NK cells / SCT-CCA: Macrophages",1
+"Macrophages","PCA: Epithelial cells / Harmony: Platelets/megakaryocytes / SCT-CCA: Macrophages",1
+"Macrophages","PCA: Fibroblasts / Harmony: Epithelial cells / SCT-CCA: Macrophages",1
+"Macrophages","PCA: Fibroblasts / Harmony: Macrophages / SCT-CCA: Epithelial cells",1
+"Macrophages","PCA: Macrophages / Harmony: B cells / SCT-CCA: Dendritic cells",1
+"Macrophages","PCA: Macrophages / Harmony: B cells / SCT-CCA: Epithelial cells",1
+"Macrophages","PCA: Macrophages / Harmony: Dendritic cells / SCT-CCA: Epithelial cells",1
+"Macrophages","PCA: Macrophages / Harmony: Dendritic cells / SCT-CCA: Neutrophils",1
+"Macrophages","PCA: Macrophages / Harmony: Dendritic cells / SCT-CCA: NK cells",1
+"Macrophages","PCA: Macrophages / Harmony: Epithelial cells / SCT-CCA: Platelets/megakaryocytes",1
+"Macrophages","PCA: Macrophages / Harmony: Erythroid cells / SCT-CCA: Epithelial cells",1
+"Macrophages","PCA: Macrophages / Harmony: Macrophages / SCT-CCA: NK cells",1
+"Macrophages","PCA: Macrophages / Harmony: Monocytes / SCT-CCA: Endothelial cells",1
+"Macrophages","PCA: Macrophages / Harmony: Monocytes / SCT-CCA: Neutrophils",1
+"Macrophages","PCA: Macrophages / Harmony: Neutrophils / SCT-CCA: Unresolved",1
+"Macrophages","PCA: Macrophages / Harmony: Platelets/megakaryocytes / SCT-CCA: Erythroid cells",1
+"Macrophages","PCA: Macrophages / Harmony: Platelets/megakaryocytes / SCT-CCA: Platelets/megakaryocytes",1
+"Macrophages","PCA: Monocytes / Harmony: Macrophages / SCT-CCA: Dendritic cells",1
+"Macrophages","PCA: Monocytes / Harmony: Macrophages / SCT-CCA: Endothelial cells",1
+"Macrophages","PCA: Monocytes / Harmony: Macrophages / SCT-CCA: Epithelial cells",1
+"Macrophages","PCA: Monocytes / Harmony: Neutrophils / SCT-CCA: Macrophages",1
+"Macrophages","PCA: Neutrophils / Harmony: Proliferating cells / SCT-CCA: Macrophages",1
+"Macrophages","PCA: Proliferating cells / Harmony: Endothelial cells / SCT-CCA: Macrophages",1
+"Macrophages","PCA: Proliferating cells / Harmony: Macrophages / SCT-CCA: Dendritic cells",1
+"Macrophages","PCA: Proliferating cells / Harmony: Macrophages / SCT-CCA: Unresolved",1
+"Macrophages","PCA: T cells / Harmony: Macrophages / SCT-CCA: Macrophages",1
+"Macrophages","PCA: Unresolved / Harmony: Epithelial cells / SCT-CCA: Macrophages",1

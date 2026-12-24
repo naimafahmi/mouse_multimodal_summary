@@ -1,0 +1,547 @@
+"panel","method","group","cells","category","gene","percent_expressing","mean_normalized_expression","log1p_mean_normalized_expression"
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"T identity","Cd3d",90.7019515684071,7.35330397091394,2.12265714573944
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"T identity","Cd3e",91.6317564115664,7.01361545397789,2.0811420267824
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"T identity","Trac",55.011750280985,1.84004555110485,1.04382009116591
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"T identity","Trbc1",32.6453458669664,1.1352419591234,0.758579970059438
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"T identity","Trbc2",60.2023091856544,2.33970632027307,1.20588287506075
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"T identity","Cd247",72.2386839685297,3.05964745442513,1.40109613595792
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"T identity","Tcf7",69.8477572289772,4.9147259220685,1.77744516027371
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"T identity","Il7r",76.4687851231225,8.19605589246822,2.21877468479332
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"T identity","Cd4",35.2814958618576,1.39932915800469,0.875189180783556
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"T identity","Cd8a",32.6453458669664,1.91212907203986,1.06888445354166
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"T identity","Cd8b1",41.2485950750996,3.78629153994707,1.56575590278911
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"NK identity","Ncr1",0.265658526616941,0.00891152259665789,0.0088720493171791
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"NK identity","Klrb1c",3.49443138857668,0.124688650485942,0.11750624222901
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"NK identity","Klrd1",31.7257586594462,1.37092269704214,0.863279203026725
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"NK identity","Klrk1",18.8924082967201,1.16774396254842,0.773686978147704
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"NK identity","Eomes",12.2713804025748,0.466689180442092,0.383007602439718
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"NK identity","Tbx21",15.541023807091,0.479147906833962,0.391466183349198
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Cytotoxicity","Nkg7",44.8349851844283,7.08800875613694,2.09038256432601
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Cytotoxicity","Gzma",6.26341064677634,1.38634197453886,0.869761638861966
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Cytotoxicity","Gzmb",16.2358230305507,2.28793216864637,1.1902588470074
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Cytotoxicity","Prf1",18.4530499642383,0.534041674205897,0.427905869594234
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Cytotoxicity","Ccl5",33.7590681516297,41.1191035203356,3.74050140309662
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Proliferation","Mki67",9.31848370287116,0.531768593447866,0.426423011246129
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Proliferation","Top2a",11.4846224583631,0.628445147275328,0.487625662191938
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Proliferation","Stmn1",20.5374476346174,0.911490595693101,0.647883354285101
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Proliferation","Pcna",52.028200674364,1.61580420081205,0.961571584009408
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Immature lymphocyte","Rag1",0.88893430060284,0.0552165179766263,0.0537459761807691
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Immature lymphocyte","Rag2",0.367834883008072,0.00706067713818823,0.00703586727187761
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Immature lymphocyte","Dntt",1.67569224481455,0.0985220698353613,0.0939657035240599
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Immature lymphocyte","Ptcra",0.367834883008072,0.00497712222343276,0.00496477729515296
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Immature lymphocyte","Cd34",1.27720445488914,0.027748916343867,0.0273708923986682
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Immature lymphocyte","Kit",1.64503933789721,0.0361640881792107,0.0355255175688792
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Alternative lineages","Ms4a1",0.326964340451619,0.00619511147095562,0.00617600065635755
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Alternative lineages","Cd79a",1.37938081128027,0.0335781757619234,0.0330267390418593
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Alternative lineages","Lyz2",85.5113926637376,8.09702603856945,2.20794755116071
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Alternative lineages","Csf1r",1.73699805864923,0.0356065618403798,0.0349873051443678
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Alternative lineages","S100a8",4.57750076632267,0.106074385940223,0.100817157565657
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Alternative lineages","Epcam",14.8870951261878,0.447926505355442,0.370132536705398
+"pca_unresolved","PCA","Annotated T, TCR+ reference",9787,"Alternative lineages","Krt8",20.6804945335649,0.715506455781422,0.539708346516178
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"T identity","Cd3d",88.0434782608696,9.06252138425737,2.30881776788601
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"T identity","Cd3e",95,10.3473147784865,2.42898113254389
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"T identity","Trac",51.0869565217391,2.79252887404856,1.33303304567197
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"T identity","Trbc1",58.4782608695652,6.8352052077383,2.05862706662496
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"T identity","Trbc2",90.6521739130435,15.0286990309795,2.77438080493615
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"T identity","Cd247",93.2608695652174,12.0264925686748,2.56698517367879
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"T identity","Tcf7",96.304347826087,17.0398767617303,2.89258468322147
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"T identity","Il7r",2.39130434782609,0.0912248958379699,0.087300822947579
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"T identity","Cd4",82.6086956521739,6.73133286266705,2.04528127498864
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"T identity","Cd8a",89.1304347826087,10.0978910255531,2.40675509256852
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"T identity","Cd8b1",89.7826086956522,13.314866520338,2.66129861404541
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"NK identity","Ncr1",0.217391304347826,0.0118858012218604,0.0118157198554076
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"NK identity","Klrb1c",0.217391304347826,0.0251416311890315,0.0248307798146278
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"NK identity","Klrd1",0.434782608695652,0.0120511220932214,0.0119790854917813
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"NK identity","Klrk1",0.217391304347826,0.00380720322850834,0.00379997417281003
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"NK identity","Eomes",0.869565217391304,0.0192860903323171,0.0191024708049138
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"NK identity","Tbx21",0,0,0
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Cytotoxicity","Nkg7",0.434782608695652,0.00990106420960395,0.00985236982702854
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Cytotoxicity","Gzma",8.69565217391304,0.366409941406689,0.312186819645351
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Cytotoxicity","Gzmb",0.434782608695652,0.00847253469823832,0.00843684422694257
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Cytotoxicity","Prf1",3.26086956521739,0.0797516400575146,0.0767310517808953
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Cytotoxicity","Ccl5",1.30434782608696,0.0343541607244484,0.0337772326486914
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Proliferation","Mki67",2.82608695652174,0.0832620773755526,0.0799769307800248
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Proliferation","Top2a",2.39130434782609,0.0706217746659098,0.0682395775204635
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Proliferation","Stmn1",33.4782608695652,1.41417913339713,0.881359325969073
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Proliferation","Pcna",43.695652173913,1.89830871870483,1.06412736641829
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Immature lymphocyte","Rag1",85,13.6647386614153,2.68544588170569
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Immature lymphocyte","Rag2",25,1.12118418499131,0.751974510563487
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Immature lymphocyte","Dntt",78.4782608695652,7.53982116546408,2.14474006676905
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Immature lymphocyte","Ptcra",5.8695652173913,0.170035633942718,0.157034204707177
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Immature lymphocyte","Cd34",1.73913043478261,0.054816181782109,0.0533665164696786
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Immature lymphocyte","Kit",1.08695652173913,0.0440471676531009,0.0431046681842226
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Alternative lineages","Ms4a1",0.217391304347826,0.0119906952205089,0.0119193763768672
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Alternative lineages","Cd79a",1.08695652173913,0.0279135350552768,0.0275310536271322
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Alternative lineages","Lyz2",92.8260869565217,11.6655483048109,2.53888557543487
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Alternative lineages","Csf1r",1.73913043478261,0.0512680999024274,0.0499971496620829
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Alternative lineages","S100a8",2.17391304347826,0.0770355395157061,0.0742123962516345
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Alternative lineages","Epcam",8.91304347826087,0.382475542657598,0.323875763594289
+"pca_unresolved","PCA","Cluster 31: TCR+",460,"Alternative lineages","Krt8",14.3478260869565,0.544892195486456,0.434954131531053
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"T identity","Cd3d",55.1724137931034,5.16460984421813,1.8188248490043
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"T identity","Cd3e",79.3103448275862,7.68767255113384,2.16190507269468
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"T identity","Trac",31.0344827586207,1.54971202892522,0.935980422960034
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"T identity","Trbc1",37.9310344827586,3.82194912830161,1.57317822978662
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"T identity","Trbc2",60.3448275862069,6.8595750550694,2.06173254073906
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"T identity","Cd247",96.551724137931,16.3790469584901,2.85526528280381
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"T identity","Tcf7",79.3103448275862,8.81988514625962,2.28440942639773
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"T identity","Il7r",3.44827586206897,0.0937647530202106,0.0896256470743396
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"T identity","Cd4",70.6896551724138,5.33552234238133,1.84617226378858
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"T identity","Cd8a",62.0689655172414,5.35094657801223,1.84860386919866
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"T identity","Cd8b1",55.1724137931034,6.14743974212436,1.96675421455611
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"NK identity","Ncr1",0,0,0
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"NK identity","Klrb1c",0,0,0
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"NK identity","Klrd1",0,0,0
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"NK identity","Klrk1",0,0,0
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"NK identity","Eomes",0,0,0
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"NK identity","Tbx21",0,0,0
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Cytotoxicity","Nkg7",3.44827586206897,0.046980743293959,0.0459105394498798
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Cytotoxicity","Gzma",5.17241379310345,0.314402270172645,0.273382014894515
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Cytotoxicity","Gzmb",0,0,0
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Cytotoxicity","Prf1",0,0,0
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Cytotoxicity","Ccl5",0,0,0
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Proliferation","Mki67",6.89655172413793,0.074484985205829,0.0718414632529842
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Proliferation","Top2a",6.89655172413793,0.194849539890097,0.178020269414631
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Proliferation","Stmn1",31.0344827586207,1.31896658429667,0.841121648638173
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Proliferation","Pcna",32.7586206896552,0.970438460060742,0.678256086543942
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Immature lymphocyte","Rag1",84.4827586206897,10.386701691015,2.43244615615634
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Immature lymphocyte","Rag2",17.2413793103448,0.468408903067331,0.384179435729851
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Immature lymphocyte","Dntt",51.7241379310345,5.16079717104729,1.81820618005686
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Immature lymphocyte","Ptcra",6.89655172413793,0.183691974485588,0.168638345930723
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Immature lymphocyte","Cd34",1.72413793103448,0.0480796969055907,0.0469596296730893
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Immature lymphocyte","Kit",1.72413793103448,0.0123851586167264,0.0123090899771971
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Alternative lineages","Ms4a1",1.72413793103448,0.0922739058621612,0.0882616754143462
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Alternative lineages","Cd79a",0,0,0
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Alternative lineages","Lyz2",89.6551724137931,10.9947867136792,2.48447211486464
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Alternative lineages","Csf1r",3.44827586206897,0.179643862117404,0.165212581158325
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Alternative lineages","S100a8",1.72413793103448,0.120737950352555,0.113987352581432
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Alternative lineages","Epcam",18.9655172413793,0.48990572189399,0.398712844058839
+"pca_unresolved","PCA","Cluster 31: TCR-",58,"Alternative lineages","Krt8",5.17241379310345,0.152844406863278,0.142232285835032
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"T identity","Cd3d",90.5008453085376,7.36674456891508,2.12426486845199
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"T identity","Cd3e",91.3884192730347,7.02217377153512,2.08220942898499
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"T identity","Trac",54.1314454775993,1.8297871814565,1.04020150792865
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"T identity","Trbc1",32.0688926458157,1.09091988255481,0.737604104339325
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"T identity","Trbc2",59.2878275570583,2.26307405874015,1.18266971387221
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"T identity","Cd247",71.5765004226543,3.05484818148094,1.39991324703441
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"T identity","Tcf7",70.2345731191885,4.91018716727324,1.77667750050592
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"T identity","Il7r",77.5359256128487,8.3954069497159,2.2402209474905
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"T identity","Cd4",34.689349112426,1.3940114867176,0.872970405251922
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"T identity","Cd8a",31.9420963651733,1.828539185542,1.0397603895294
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"T identity","Cd8b1",40.6593406593407,3.72416817417382,1.55269149765357
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"NK identity","Ncr1",0.243026204564666,0.00785444917028687,0.00782376355872131
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"NK identity","Klrb1c",3.55029585798817,0.127158769683715,0.119700103292932
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"NK identity","Klrd1",31.9843617920541,1.39258791903454,0.872375591437621
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"NK identity","Klrk1",18.5333896872358,1.17323161780078,0.776215284549814
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"NK identity","Eomes",11.876584953508,0.462209224239571,0.379948459323581
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"NK identity","Tbx21",14.740067624683,0.467996965763527,0.383898863271609
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Cytotoxicity","Nkg7",44.6639898562975,7.05396091549587,2.08616400961092
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Cytotoxicity","Gzma",5.61073541842773,1.363256235305,0.860040428764815
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Cytotoxicity","Gzmb",15.5008453085376,2.2408660210984,1.17584058455097
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Cytotoxicity","Prf1",18.3431952662722,0.52794469968805,0.423923498785776
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Cytotoxicity","Ccl5",33.3791208791209,41.8466949399154,3.75762851114525
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Proliferation","Mki67",6.07565511411665,0.146706267984579,0.136893718153905
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Proliferation","Top2a",8.41081994928149,0.186993276958772,0.171423451718292
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Proliferation","Stmn1",17.6986475063398,0.453298388048138,0.373835723482744
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Proliferation","Pcna",50.676246830093,1.44110432567139,0.892450529404299
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Immature lymphocyte","Rag1",0.105663567202029,0.00573159746853143,0.00571523435849468
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Immature lymphocyte","Rag2",0.0105663567202029,0.000137029655300258,0.000137020267594628
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Immature lymphocyte","Dntt",0.898140321217244,0.0216431777675366,0.0214122896899038
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Immature lymphocyte","Ptcra",0.0105663567202029,9.37897809355838e-05,9.37853829490685e-05
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Immature lymphocyte","Cd34",1.26796280642434,0.0271630666874458,0.026800697979509
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Immature lymphocyte","Kit",1.57438715131023,0.036417332109959,0.0357698929449484
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Alternative lineages","Ms4a1",0.359256128486898,0.00676788646649435,0.00674508713393695
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Alternative lineages","Cd79a",1.39475908706678,0.0368421691715999,0.0361797182150841
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Alternative lineages","Lyz2",85.6191885038039,8.35786080947422,2.23621671837254
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Alternative lineages","Csf1r",1.77514792899408,0.0380084015620305,0.0373038787013362
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Alternative lineages","S100a8",4.71259509721048,0.111219162725127,0.105457757382311
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Alternative lineages","Epcam",14.9725274725275,0.467789130868085,0.383757276051731
+"harmony_unresolved","Harmony","Annotated T, TCR+ reference",9464,"Alternative lineages","Krt8",20.8157227387997,0.739021765315203,0.553322751288763
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"T identity","Cd3d",87.527352297593,9.05532283125237,2.30810212924848
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"T identity","Cd3e",94.7483588621444,10.3299850982083,2.42745275978824
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"T identity","Trac",49.890590809628,2.71876038448208,1.31339038277367
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"T identity","Trbc1",59.0809628008753,6.87191565830557,2.06330144555454
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"T identity","Trbc2",89.7155361050328,14.9517655898322,2.76956951839187
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"T identity","Cd247",93.2166301969365,12.2446689968604,2.58359513161224
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"T identity","Tcf7",96.0612691466083,16.9763263154682,2.88905568755918
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"T identity","Il7r",2.18818380743982,0.0854786239334788,0.0820210177733383
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"T identity","Cd4",83.1509846827133,6.78480305538892,2.05217350700693
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"T identity","Cd8a",90.3719912472648,10.2243346073888,2.41808415413313
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"T identity","Cd8b1",90.3719912472648,13.4797986986162,2.67275448483167
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"NK identity","Ncr1",0.218818380743982,0.0119638261751767,0.0118928253402211
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"NK identity","Klrb1c",0.218818380743982,0.0253066747198129,0.0249917626891165
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"NK identity","Klrd1",0.218818380743982,0.00817401496989102,0.00814078864836154
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"NK identity","Klrk1",0.218818380743982,0.0038321958098771,0.00382487165328588
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"NK identity","Eomes",0.87527352297593,0.0194126948640391,0.0192266721168526
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"NK identity","Tbx21",0,0,0
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Cytotoxicity","Nkg7",0,0,0
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Cytotoxicity","Gzma",8.7527352297593,0.337016531084749,0.290440662355073
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Cytotoxicity","Gzmb",0.656455142231947,0.0139190961957024,0.0138231151966081
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Cytotoxicity","Prf1",3.28227571115974,0.0802751737996865,0.0772157992377925
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Cytotoxicity","Ccl5",1.31291028446389,0.0345796803790946,0.0339952383200754
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Proliferation","Mki67",2.84463894967177,0.0852066150060706,0.0817703974402265
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Proliferation","Top2a",2.40700218818381,0.0803106584936332,0.0772486465270967
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Proliferation","Stmn1",32.6039387308534,1.33467723959112,0.847873654410772
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Proliferation","Pcna",42.8884026258206,1.8798145631631,1.05772590428428
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Immature lymphocyte","Rag1",86.4332603938731,13.8729539982928,2.69954439563807
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Immature lymphocyte","Rag2",25.164113785558,1.12854425622758,0.755438298283952
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Immature lymphocyte","Dntt",78.7746170678337,7.6280368208038,2.15501699611212
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Immature lymphocyte","Ptcra",5.90809628008753,0.171151841605362,0.157987744531626
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Immature lymphocyte","Cd34",1.53172866520788,0.0500658343765902,0.0488528616101828
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Immature lymphocyte","Kit",1.31291028446389,0.0505900580687149,0.0493519663944478
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Alternative lineages","Ms4a1",0.218818380743982,0.0120694087558733,0.0119971542405279
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Alternative lineages","Cd79a",1.09409190371991,0.0280967748915259,0.0277093016017146
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Alternative lineages","Lyz2",92.5601750547046,11.7526152730618,2.54573637002614
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Alternative lineages","Csf1r",1.53172866520788,0.0476484346465535,0.0465480664949921
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Alternative lineages","S100a8",1.75054704595186,0.0667312500113305,0.0645990661903048
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Alternative lineages","Epcam",8.97155361050328,0.385849495762752,0.326313305955745
+"harmony_unresolved","Harmony","Cluster 26: TCR+",457,"Alternative lineages","Krt8",15.0984682713348,0.573828941394699,0.453511466449406
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"T identity","Cd3d",52.5423728813559,5.00870315819918,1.79320894459743
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"T identity","Cd3e",77.9661016949153,7.3053415980155,2.11689887382871
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"T identity","Trac",32.2033898305085,1.56082806243794,0.940330668078772
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"T identity","Trbc1",38.9830508474576,3.84544095254917,1.57803825307945
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"T identity","Trbc2",57.6271186440678,6.57238375621655,2.02450791302118
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"T identity","Cd247",96.6101694915254,16.6500805671673,2.87074034808091
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"T identity","Tcf7",76.271186440678,8.25984890206585,2.22568773125345
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"T identity","Il7r",6.77966101694915,0.226632043097377,0.204272237378543
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"T identity","Cd4",69.4915254237288,4.91929766843201,1.77821780476879
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"T identity","Cd8a",59.3220338983051,4.98033262531909,1.7884761893787
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"T identity","Cd8b1",54.2372881355932,6.04324584819005,1.95206912189692
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"NK identity","Ncr1",0,0,0
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"NK identity","Klrb1c",0,0,0
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"NK identity","Klrd1",0,0,0
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"NK identity","Klrk1",0,0,0
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"NK identity","Eomes",0,0,0
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"NK identity","Tbx21",0,0,0
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Cytotoxicity","Nkg7",5.08474576271187,0.0785425208731432,0.0756106120069745
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Cytotoxicity","Gzma",3.38983050847458,0.138146103267195,0.129400713462655
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Cytotoxicity","Gzmb",0,0,0
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Cytotoxicity","Prf1",0,0,0
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Cytotoxicity","Ccl5",0,0,0
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Proliferation","Mki67",8.47457627118644,0.105580589193287,0.100370617069337
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Proliferation","Top2a",6.77966101694915,0.191547005315688,0.175252467316223
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Proliferation","Stmn1",28.8135593220339,1.22824029251369,0.801212167467506
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Proliferation","Pcna",30.5084745762712,0.919804887594462,0.652223559831371
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Immature lymphocyte","Rag1",81.3559322033898,10.1706880326576,2.41329320766198
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Immature lymphocyte","Rag2",16.9491525423729,0.460469769117037,0.378758143635907
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Immature lymphocyte","Dntt",49.1525423728814,4.66310047687026,1.73397152966723
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Immature lymphocyte","Ptcra",6.77966101694915,0.180578551189222,0.166004615938954
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Immature lymphocyte","Cd34",1.69491525423729,0.0472647867885468,0.0461818003810834
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Immature lymphocyte","Kit",1.69491525423729,0.01217524067407,0.0121017185957534
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Alternative lineages","Ms4a1",1.69491525423729,0.0907099413560229,0.0868288065676855
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Alternative lineages","Cd79a",0,0,0
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Alternative lineages","Lyz2",89.8305084745763,11.8071081256873,2.55000033911051
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Alternative lineages","Csf1r",5.08474576271187,0.305196566391076,0.266353655018794
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Alternative lineages","S100a8",1.69491525423729,0.118691544414376,0.112159738439015
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Alternative lineages","Epcam",20.3389830508475,0.918554128969444,0.651571844520796
+"harmony_unresolved","Harmony","Cluster 26: TCR-",59,"Alternative lineages","Krt8",11.864406779661,0.68952764288058,0.524448988613132
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"T identity","Cd3d",90.5008453085376,7.36674456891508,2.12426486845199
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"T identity","Cd3e",91.3884192730347,7.02217377153512,2.08220942898499
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"T identity","Trac",54.1314454775993,1.8297871814565,1.04020150792865
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"T identity","Trbc1",32.0688926458157,1.09091988255481,0.737604104339325
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"T identity","Trbc2",59.2878275570583,2.26307405874015,1.18266971387221
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"T identity","Cd247",71.5765004226543,3.05484818148094,1.39991324703441
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"T identity","Tcf7",70.2345731191885,4.91018716727324,1.77667750050592
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"T identity","Il7r",77.5359256128487,8.3954069497159,2.2402209474905
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"T identity","Cd4",34.689349112426,1.3940114867176,0.872970405251922
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"T identity","Cd8a",31.9420963651733,1.828539185542,1.0397603895294
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"T identity","Cd8b1",40.6593406593407,3.72416817417382,1.55269149765357
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"NK identity","Ncr1",0.243026204564666,0.00785444917028687,0.00782376355872131
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"NK identity","Klrb1c",3.55029585798817,0.127158769683715,0.119700103292932
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"NK identity","Klrd1",31.9843617920541,1.39258791903454,0.872375591437621
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"NK identity","Klrk1",18.5333896872358,1.17323161780078,0.776215284549814
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"NK identity","Eomes",11.876584953508,0.462209224239571,0.379948459323581
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"NK identity","Tbx21",14.740067624683,0.467996965763527,0.383898863271609
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Cytotoxicity","Nkg7",44.6639898562975,7.05396091549587,2.08616400961092
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Cytotoxicity","Gzma",5.61073541842773,1.363256235305,0.860040428764815
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Cytotoxicity","Gzmb",15.5008453085376,2.2408660210984,1.17584058455097
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Cytotoxicity","Prf1",18.3431952662722,0.52794469968805,0.423923498785776
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Cytotoxicity","Ccl5",33.3791208791209,41.8466949399154,3.75762851114525
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Proliferation","Mki67",6.07565511411665,0.146706267984579,0.136893718153905
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Proliferation","Top2a",8.41081994928149,0.186993276958772,0.171423451718292
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Proliferation","Stmn1",17.6986475063398,0.453298388048138,0.373835723482744
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Proliferation","Pcna",50.676246830093,1.44110432567139,0.892450529404299
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Immature lymphocyte","Rag1",0.105663567202029,0.00573159746853143,0.00571523435849468
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Immature lymphocyte","Rag2",0.0105663567202029,0.000137029655300258,0.000137020267594628
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Immature lymphocyte","Dntt",0.898140321217244,0.0216431777675366,0.0214122896899038
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Immature lymphocyte","Ptcra",0.0105663567202029,9.37897809355838e-05,9.37853829490685e-05
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Immature lymphocyte","Cd34",1.26796280642434,0.0271630666874458,0.026800697979509
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Immature lymphocyte","Kit",1.57438715131023,0.036417332109959,0.0357698929449484
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Alternative lineages","Ms4a1",0.359256128486898,0.00676788646649435,0.00674508713393695
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Alternative lineages","Cd79a",1.39475908706678,0.0368421691715999,0.0361797182150841
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Alternative lineages","Lyz2",85.6191885038039,8.35786080947422,2.23621671837254
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Alternative lineages","Csf1r",1.77514792899408,0.0380084015620305,0.0373038787013362
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Alternative lineages","S100a8",4.71259509721048,0.111219162725127,0.105457757382311
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Alternative lineages","Epcam",14.9725274725275,0.467789130868085,0.383757276051731
+"harmony_proliferating","Harmony","Annotated T, TCR+ reference",9464,"Alternative lineages","Krt8",20.8157227387997,0.739021765315203,0.553322751288763
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"T identity","Cd3d",50,2.22558752510785,1.17111511198329
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"T identity","Cd3e",44.4444444444444,2.15077129294431,1.14764727776843
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"T identity","Trac",38.8888888888889,1.15768314513708,0.769035028037617
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"T identity","Trbc1",16.6666666666667,0.625627201638422,0.485893711553378
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"T identity","Trbc2",11.1111111111111,0.311456608746379,0.271138434566925
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"T identity","Cd247",38.8888888888889,0.950962824237091,0.668323006737283
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"T identity","Tcf7",22.2222222222222,1.47072539200713,0.904511788498617
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"T identity","Il7r",33.3333333333333,1.28577485965882,0.826705073934053
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"T identity","Cd4",16.6666666666667,0.456986648448579,0.376370363443269
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"T identity","Cd8a",16.6666666666667,0.953021626482018,0.669377725300727
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"T identity","Cd8b1",22.2222222222222,0.888458532762771,0.635760905165344
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"NK identity","Ncr1",0,0,0
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"NK identity","Klrb1c",0,0,0
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"NK identity","Klrd1",5.55555555555556,0.104231811548885,0.0991499000424628
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"NK identity","Klrk1",22.2222222222222,0.948302276572036,0.666958365960545
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"NK identity","Eomes",5.55555555555556,0.287405874576076,0.25262924375792
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"NK identity","Tbx21",5.55555555555556,0.262798276043309,0.233330112514918
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Cytotoxicity","Nkg7",16.6666666666667,2.08280151881078,1.12583876759408
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Cytotoxicity","Gzma",5.55555555555556,0.0521159057744424,0.0508032848381985
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Cytotoxicity","Gzmb",11.1111111111111,2.05280811460989,1.11606186035592
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Cytotoxicity","Prf1",11.1111111111111,0.258552799203206,0.229962488788041
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Cytotoxicity","Ccl5",33.3333333333333,8.51712813539103,2.25309313684228
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Proliferation","Mki67",72.2222222222222,6.3751694073164,1.99811887244565
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Proliferation","Top2a",72.2222222222222,6.03977230342733,1.95157582638373
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Proliferation","Stmn1",77.7777777777778,7.7536725915511,2.16947333705843
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Proliferation","Pcna",38.8888888888889,3.02181408016885,1.39173306456567
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Immature lymphocyte","Rag1",5.55555555555556,0.0210155115490744,0.0207977315735627
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Immature lymphocyte","Rag2",0,0,0
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Immature lymphocyte","Dntt",5.55555555555556,0.0630465346472231,0.0611388751158653
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Immature lymphocyte","Ptcra",0,0,0
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Immature lymphocyte","Cd34",0,0,0
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Immature lymphocyte","Kit",0,0,0
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Alternative lineages","Ms4a1",5.55555555555556,0.17415534656914,0.160549035112997
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Alternative lineages","Cd79a",16.6666666666667,0.72665711112165,0.546187233488538
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Alternative lineages","Lyz2",83.3333333333333,86.3115591107505,4.46948286084746
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Alternative lineages","Csf1r",22.2222222222222,0.425477453699202,0.354506812829656
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Alternative lineages","S100a8",5.55555555555556,0.0268189985785931,0.0264656725497457
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Alternative lineages","Epcam",11.1111111111111,0.728477702326256,0.5472410802826
+"harmony_proliferating","Harmony","Cluster 16: TCR+",18,"Alternative lineages","Krt8",16.6666666666667,0.71615229708154,0.540084748340633
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"T identity","Cd3d",1.55148095909732,0.0665283510971521,0.0644088418831602
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"T identity","Cd3e",2.2919605077574,0.10502644891695,0.0998692703547109
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"T identity","Trac",1.30465444287729,0.0229343840304617,0.0226753441796981
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"T identity","Trbc1",0.564174894217207,0.0339025905820853,0.0333405652482314
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"T identity","Trbc2",1.02256699576869,0.0450526760322402,0.0440672918327039
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"T identity","Cd247",1.79830747531735,0.0525781811328077,0.0512425651770132
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"T identity","Tcf7",2.85613540197461,0.128884902104726,0.121230333207736
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"T identity","Il7r",19.2172073342736,0.344026777088128,0.295670165331156
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"T identity","Cd4",1.44569816643159,0.0342574939338618,0.0336837720994972
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"T identity","Cd8a",0.528913963328632,0.0135713940671271,0.0134801275143933
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"T identity","Cd8b1",0.634696755994358,0.0274636342762053,0.0270932743300088
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"NK identity","Ncr1",0.105782792665726,0.00513958625798725,0.00512642366545847
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"NK identity","Klrb1c",0.952045133991537,0.00379522418023328,0.00378804048702478
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"NK identity","Klrd1",4.40761636107193,0.108584881415286,0.103084320363476
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"NK identity","Klrk1",5.78279266572638,0.15650457556407,0.145402159070696
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"NK identity","Eomes",0.352609308885755,0.00813039150234012,0.00809751793247392
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"NK identity","Tbx21",1.05782792665726,0.0199118116770361,0.0197161644182121
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Cytotoxicity","Nkg7",1.62200282087447,0.0948825067958111,0.0906470577815834
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Cytotoxicity","Gzma",0.952045133991537,0.0489461446204704,0.0477859883636002
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Cytotoxicity","Gzmb",0.634696755994358,0.0265096144819881,0.0261643237086705
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Cytotoxicity","Prf1",0.634696755994358,0.0131845450303327,0.0130983854071867
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Cytotoxicity","Ccl5",7.40479548660085,0.453336274733217,0.373861792589788
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Proliferation","Mki67",75.6346967559944,5.26926375928882,1.83565892498928
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Proliferation","Top2a",68.2299012693935,4.45905801674624,1.69727625046732
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Proliferation","Stmn1",81.4880112834979,6.69366999175608,2.04039791177468
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Proliferation","Pcna",72.4612129760226,3.80699271753596,1.57007167394
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Immature lymphocyte","Rag1",0.211565585331453,0.00279598587726684,0.00279208437941723
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Immature lymphocyte","Rag2",0.176304654442877,0.00277927401431201,0.00277541897344676
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Immature lymphocyte","Dntt",0.0705218617771509,0.00369895664473005,0.00369213232799095
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Immature lymphocyte","Ptcra",0.176304654442877,0.000525454942008576,0.000525316938901362
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Immature lymphocyte","Cd34",2.39774330042313,0.0706486991013314,0.0682647256143199
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Immature lymphocyte","Kit",6.06488011283498,0.135679366282561,0.127231032468796
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Alternative lineages","Ms4a1",3.56135401974612,0.140916520241145,0.131831904523368
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Alternative lineages","Cd79a",5.8885754583921,0.442504800619397,0.366381047380297
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Alternative lineages","Lyz2",98.1311706629055,176.784422604718,5.18057170734469
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Alternative lineages","Csf1r",61.2482369534556,1.23617235746461,0.804765635266931
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Alternative lineages","S100a8",32.3695345557123,1.21761772997005,0.796433525097849
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Alternative lineages","Epcam",27.1156558533145,1.05676821005547,0.721135920828834
+"harmony_proliferating","Harmony","Cluster 16: TCR-",2836,"Alternative lineages","Krt8",28.2792665726375,1.79032473547849,1.02615798170479
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"T identity","Cd3d",95.9537572254335,6.87657442318286,2.06389309148239
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"T identity","Cd3e",98.2658959537572,6.91194636122454,2.06837381487687
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"T identity","Trac",79.4797687861272,2.23848334559982,1.17510511699979
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"T identity","Trbc1",49.4219653179191,2.44654944642392,1.23737357009222
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"T identity","Trbc2",88.150289017341,4.78050703691983,1.75449140148737
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"T identity","Cd247",89.0173410404624,2.95969594817839,1.37616724155556
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"T identity","Tcf7",61.5606936416185,5.58268005472762,1.88444196556191
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"T identity","Il7r",47.1098265895954,2.57827854558496,1.27488183157708
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"T identity","Cd4",51.4450867052023,1.59637328263248,0.954115579965736
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"T identity","Cd8a",51.7341040462428,4.05206339364316,1.61979675263659
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"T identity","Cd8b1",58.0924855491329,5.54796966102837,1.87915502617934
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"NK identity","Ncr1",0.289017341040462,0.0111331795470132,0.0110716618740204
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"NK identity","Klrb1c",1.44508670520231,0.0390924136865245,0.0383476529995812
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"NK identity","Klrd1",23.6994219653179,0.688022012847332,0.52355743687507
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"NK identity","Klrk1",26.878612716763,0.917817229597539,0.651187679740021
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"NK identity","Eomes",22.2543352601156,0.537275900138283,0.430011954067476
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"NK identity","Tbx21",36.7052023121387,0.747652589336321,0.558273509961171
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Cytotoxicity","Nkg7",49.1329479768786,7.5245635416691,2.14295182440078
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Cytotoxicity","Gzma",23.121387283237,1.70337655548702,0.99450156779762
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Cytotoxicity","Gzmb",34.971098265896,3.2899536372072,1.45627592570372
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Cytotoxicity","Prf1",20.2312138728324,0.579259496420195,0.456956064025511
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Cytotoxicity","Ccl5",41.907514450867,17.6318418823263,2.924872046196
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Proliferation","Mki67",96.242774566474,10.9769187328835,2.48298135867755
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Proliferation","Top2a",93.0635838150289,12.475340532806,2.60086138792702
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Proliferation","Stmn1",97.6878612716763,13.4116289696801,2.6680354480138
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Proliferation","Pcna",89.3063583815029,6.34827305112705,1.99446532658721
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Immature lymphocyte","Rag1",21.6763005780347,1.34719081253201,0.853219214174318
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Immature lymphocyte","Rag2",10.1156069364162,0.195971093912389,0.178958486266791
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Immature lymphocyte","Dntt",23.6994219653179,2.22953669488602,1.17233868883055
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Immature lymphocyte","Ptcra",10.1156069364162,0.138218117670411,0.129463984886953
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Immature lymphocyte","Cd34",1.44508670520231,0.013930767956183,0.0138346266607328
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Immature lymphocyte","Kit",3.46820809248555,0.0223801054306874,0.0221333457572559
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Alternative lineages","Ms4a1",0,0,0
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Alternative lineages","Cd79a",1.73410404624277,0.0182218912208425,0.018057862177236
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Alternative lineages","Lyz2",84.393063583815,2.86493187848782,1.35194405665452
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Alternative lineages","Csf1r",1.73410404624277,0.00940875748217212,0.00936477081483404
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Alternative lineages","S100a8",1.73410404624277,0.0136759180910917,0.0135832466784246
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Alternative lineages","Epcam",13.2947976878613,0.12961804595784,0.121879563158483
+"harmony_proliferating","Harmony","Cluster 28: TCR+",346,"Alternative lineages","Krt8",17.6300578034682,0.22106110085001,0.199720235522726
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"T identity","Cd3d",53.4883720930233,3.74515199641888,1.55712346451384
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"T identity","Cd3e",65.1162790697674,4.13835060108653,1.6367321332391
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"T identity","Trac",55.8139534883721,1.38456162170138,0.869015301031321
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"T identity","Trbc1",46.5116279069767,0.724492763459293,0.544932957073569
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"T identity","Trbc2",62.7906976744186,2.4303623717248,1.2326659033307
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"T identity","Cd247",62.7906976744186,2.80297648818118,1.33578404648714
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"T identity","Tcf7",53.4883720930233,3.30415626860108,1.45958112996085
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"T identity","Il7r",72.0930232558139,4.05680437070579,1.62073473649803
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"T identity","Cd4",25.5813953488372,0.857103576716691,0.619018057183833
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"T identity","Cd8a",20.9302325581395,1.3109454974868,0.837656747062081
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"T identity","Cd8b1",23.2558139534884,2.04777762845148,1.11441267861815
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"NK identity","Ncr1",16.2790697674419,1.05352012627548,0.719555455328451
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"NK identity","Klrb1c",18.6046511627907,0.590252688255426,0.463892927036235
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"NK identity","Klrd1",27.906976744186,1.35500284408794,0.856541935148304
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"NK identity","Klrk1",41.8604651162791,2.35260723782181,1.209738323081
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"NK identity","Eomes",23.2558139534884,0.472614411295718,0.387039332198033
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"NK identity","Tbx21",32.5581395348837,0.966246330550117,0.67612630917125
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Cytotoxicity","Nkg7",44.1860465116279,9.18626637612602,2.32104037932075
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Cytotoxicity","Gzma",25.5813953488372,16.4671732863727,2.86032330718325
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Cytotoxicity","Gzmb",32.5581395348837,5.5115338802794,1.8735750475572
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Cytotoxicity","Prf1",25.5813953488372,2.76504885260872,1.32576083662816
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Cytotoxicity","Ccl5",37.2093023255814,23.9193587212043,3.21564496008912
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Proliferation","Mki67",93.0232558139535,10.2525842662595,2.42059781482694
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Proliferation","Top2a",90.6976744186046,12.4185391386297,2.59663726858611
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Proliferation","Stmn1",93.0232558139535,11.919538755869,2.55874079770705
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Proliferation","Pcna",81.3953488372093,6.06573482500405,1.95525701992877
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Immature lymphocyte","Rag1",9.30232558139535,0.905394628671379,0.644689141283409
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Immature lymphocyte","Rag2",9.30232558139535,0.120893578824365,0.114126205439304
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Immature lymphocyte","Dntt",13.953488372093,1.16375109575654,0.771843333923656
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Immature lymphocyte","Ptcra",6.97674418604651,0.0582870533274385,0.0566516135809704
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Immature lymphocyte","Cd34",2.32558139534884,0.00817312643336205,0.00813990731546928
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Immature lymphocyte","Kit",16.2790697674419,0.439423594651963,0.364242751962196
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Alternative lineages","Ms4a1",0,0,0
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Alternative lineages","Cd79a",0,0,0
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Alternative lineages","Lyz2",83.7209302325581,6.7542876319489,2.04824593321498
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Alternative lineages","Csf1r",0,0,0
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Alternative lineages","S100a8",2.32558139534884,0.104146054426728,0.0990722347809864
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Alternative lineages","Epcam",13.953488372093,0.261986067119943,0.232686723741074
+"harmony_proliferating","Harmony","Cluster 28: TCR-",43,"Alternative lineages","Krt8",18.6046511627907,0.375662319092726,0.318935301757671
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"T identity","Cd3d",89.5224965534528,6.93746484323246,2.07159393500994
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"T identity","Cd3e",90.2995362827422,6.27942019069054,1.98505121490092
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"T identity","Trac",52.53791201905,1.80316977060377,1.0307508378133
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"T identity","Trbc1",32.6732673267327,1.37403581801482,0.864591383695741
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"T identity","Trbc2",58.8920917408197,2.79726282328829,1.33428049752372
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"T identity","Cd247",74.0067677653841,3.6984406128163,1.54723066915619
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"T identity","Tcf7",77.9546309061286,6.25081428546742,1.98111377779659
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"T identity","Il7r",81.2633162050382,8.83999166608929,2.28645486412166
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"T identity","Cd4",44.2787316706354,1.96016268067701,1.08524422651392
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"T identity","Cd8a",25.6047123699712,1.47100504237094,0.904624967623954
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"T identity","Cd8b1",34.4278731670635,3.0309916779535,1.39401241962124
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"NK identity","Ncr1",0.0877302920165434,0.00296719923863866,0.00296280579165392
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"NK identity","Klrb1c",1.59167815515729,0.0574864880065781,0.0558948545579215
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"NK identity","Klrd1",23.7999749342023,0.927221261822266,0.656079204751579
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"NK identity","Klrk1",11.7934578267953,0.626437488369623,0.486392032973895
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"NK identity","Eomes",3.78493545557087,0.120830489501912,0.114069919009264
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"NK identity","Tbx21",7.56987091114175,0.220629343740046,0.199366581262072
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Cytotoxicity","Nkg7",29.1515227472114,1.96009323096391,1.08522076478722
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Cytotoxicity","Gzma",2.00526381752099,0.0678427120733402,0.0656404563526509
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Cytotoxicity","Gzmb",5.02569244266199,0.322536883245922,0.279551773394259
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Cytotoxicity","Prf1",10.3772402556711,0.222297211700856,0.200732048607982
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Cytotoxicity","Ccl5",15.5783932823662,2.42327545653984,1.23059782856854
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Proliferation","Mki67",5.48940970046372,0.161782214784816,0.149955218131368
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Proliferation","Top2a",7.60746960772027,0.188345646676122,0.172562127003755
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Proliferation","Stmn1",18.7993482892593,0.539600560488237,0.431523006475346
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Proliferation","Pcna",50.9211680661737,1.49700563750818,0.915092269007614
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Immature lymphocyte","Rag1",5.08835693695952,0.791159695922997,0.582863284889694
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Immature lymphocyte","Rag2",1.45381626770272,0.0637263464481291,0.061778164651764
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Immature lymphocyte","Dntt",5.53954129590174,0.465900879153649,0.38246998805011
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Immature lymphocyte","Ptcra",0.401052763504198,0.010675555729113,0.0106189743198214
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Immature lymphocyte","Cd34",1.32848727910766,0.0306252526932091,0.030165659516132
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Immature lymphocyte","Kit",1.65434264945482,0.0395542490272848,0.0387920145706398
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Alternative lineages","Ms4a1",0.36345406692568,0.0075812603699072,0.00755266704022694
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Alternative lineages","Cd79a",1.51648076200025,0.0361151362348554,0.035478273024044
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Alternative lineages","Lyz2",87.4545682416343,8.86292082462125,2.28878235442481
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Alternative lineages","Csf1r",1.86740193006642,0.0401377843140837,0.0393531892953179
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Alternative lineages","S100a8",4.69983707231483,0.110838489984928,0.105115126538814
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Alternative lineages","Epcam",14.9768141371099,0.481157694763576,0.392824008188171
+"sct_cca_nk","SCT-CCA","Annotated T, TCR+ reference",7979,"Alternative lineages","Krt8",20.8422108033588,0.745046388772513,0.556781139124837
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"T identity","Cd3d",94.4415851775605,9.46554984242605,2.34808889560001
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"T identity","Cd3e",97.3751930005147,10.7075470114714,2.46023367756794
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"T identity","Trac",61.1940298507463,2.14037259752442,1.14434145451241
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"T identity","Trbc1",36.4899639732373,1.25977731080878,0.815266273388936
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"T identity","Trbc2",68.9655172413793,3.04857892991591,1.39836593804289
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"T identity","Cd247",68.3993823983531,2.53838772774159,1.2636711792587
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"T identity","Tcf7",44.6731857951621,2.14566649218635,1.14602578890421
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"T identity","Il7r",45.2907874420998,4.59772336714452,1.72235997349933
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"T identity","Cd4",7.25681935151827,0.317687373395055,0.275878210216909
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"T identity","Cd8a",71.6417910447761,5.24280705492646,1.83142992977572
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"T identity","Cd8b1",77.6119402985075,8.71523469622438,2.27369524066672
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"NK identity","Ncr1",1.54400411734431,0.0751524436754867,0.0724624595960323
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"NK identity","Klrb1c",11.5800308800823,0.441056910055191,0.365376809683196
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"NK identity","Klrd1",59.3412249099331,3.00883693001483,1.38850115685773
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"NK identity","Klrk1",44.0041173443129,3.23343125994853,1.4430128368002
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"NK identity","Eomes",43.2835820895522,1.76658769726287,1.01761468256908
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"NK identity","Tbx21",42.0483787956768,1.4120818952405,0.880490231539162
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Cytotoxicity","Nkg7",98.7647967061245,26.4661727234079,3.31295516471454
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Cytotoxicity","Gzma",22.439526505404,7.01454298483672,2.08125776445287
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Cytotoxicity","Gzmb",56.5105506948019,9.72038371935005,2.37214694971753
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Cytotoxicity","Prf1",48.4302624807,1.79844070832658,1.02906237217703
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Cytotoxicity","Ccl5",99.9485331960885,193.828351507836,5.27211892223962
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Proliferation","Mki67",10.7565620174987,0.243644916359319,0.218046516561897
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Proliferation","Top2a",13.2269686052496,0.299204476593036,0.261752136072847
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Proliferation","Stmn1",19.5573854863613,0.505909631880412,0.409397122185814
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Proliferation","Pcna",50.0772002058672,1.43588313539035,0.890309374719174
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Immature lymphocyte","Rag1",0.0514668039114771,0.00257334019557385,0.00257003482504032
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Immature lymphocyte","Rag2",0.0514668039114771,0.000667446555718806,0.000667223912329302
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Immature lymphocyte","Dntt",0.154400411734431,0.00410100409896903,0.00409261790172681
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Immature lymphocyte","Ptcra",0,0,0
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Immature lymphocyte","Cd34",1.23520329387545,0.025869742720669,0.025540782276327
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Immature lymphocyte","Kit",1.1322696860525,0.0229424442943809,0.0226832236999192
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Alternative lineages","Ms4a1",0.308800823468863,0.0167423524003643,0.0166037441642851
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Alternative lineages","Cd79a",0.772002058672156,0.0469044531658124,0.0458376700028735
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Alternative lineages","Lyz2",80.1338136901698,6.47073599380241,2.01099352090474
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Alternative lineages","Csf1r",1.3381369016984,0.0306391731658961,0.0301791662477405
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Alternative lineages","S100a8",3.91147709727226,0.0933884470217179,0.089281541318786
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Alternative lineages","Epcam",14.1533710756562,0.355656889915547,0.304286126464718
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR+",1943,"Alternative lineages","Krt8",20.174987133299,0.66934188490039,0.51242946786041
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"T identity","Cd3d",7.90874524714829,0.555159113175872,0.441577863982266
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"T identity","Cd3e",6.61596958174905,0.51417357721645,0.414869796539076
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"T identity","Trac",10.6463878326996,0.315143104423233,0.273945484365205
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"T identity","Trbc1",28.5551330798479,0.940719839910163,0.663058955752737
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"T identity","Trbc2",16.5779467680608,0.541958789070822,0.433053549148996
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"T identity","Cd247",54.7528517110266,2.36425949418261,1.21320787771552
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"T identity","Tcf7",19.8859315589354,0.789545882145219,0.581961890540528
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"T identity","Il7r",9.20152091254753,0.689170526336202,0.524237595628129
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"T identity","Cd4",0.874524714828897,0.0275807305825033,0.0272072342117778
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"T identity","Cd8a",2.73764258555133,0.170579639148683,0.157499044206444
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"T identity","Cd8b1",2.85171102661597,0.268160009064836,0.237567038167955
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"NK identity","Ncr1",83.7642585551331,8.1102250742532,2.20939741725133
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"NK identity","Klrb1c",88.6692015209125,11.5563698284064,2.53022809286311
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"NK identity","Klrd1",78.1368821292776,5.50639034389579,1.87278482377609
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"NK identity","Klrk1",84.6007604562738,6.90091807011324,2.06697896412769
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"NK identity","Eomes",68.0608365019012,4.73287072986067,1.74621640524375
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"NK identity","Tbx21",68.1368821292776,4.22196006275024,1.65287282236379
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Cytotoxicity","Nkg7",96.6920152091255,35.9851426839464,3.61051628291927
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Cytotoxicity","Gzma",91.4828897338403,97.6962652245701,4.59204710605349
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Cytotoxicity","Gzmb",81.9391634980988,19.2709993212547,3.00919125975458
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Cytotoxicity","Prf1",91.6349809885932,16.6889122804081,2.87293801845807
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Cytotoxicity","Ccl5",98.8593155893536,148.615649577579,5.00806966954498
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Proliferation","Mki67",3.61216730038023,0.120845877633291,0.114083648137701
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Proliferation","Top2a",5.36121673003802,0.156864903819543,0.145713677193156
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Proliferation","Stmn1",27.6425855513308,0.96073458765082,0.673319192644106
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Proliferation","Pcna",38.1368821292776,1.27799669188457,0.823296412822253
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Immature lymphocyte","Rag1",0.114068441064639,0.00216550727101807,0.00216316593965179
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Immature lymphocyte","Rag2",0.0380228136882129,0.00075939312339151,0.000759104930325576
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Immature lymphocyte","Dntt",0.152091254752852,0.0049568121767479,0.00494456762921524
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Immature lymphocyte","Ptcra",0,0,0
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Immature lymphocyte","Cd34",1.36882129277567,0.0372509668325371,0.0365739123417937
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Immature lymphocyte","Kit",5.43726235741445,0.179414525352474,0.165018150391481
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Alternative lineages","Ms4a1",0.570342205323194,0.0231596249314957,0.022895510898292
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Alternative lineages","Cd79a",1.71102661596958,0.0623967815798047,0.0605274703489648
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Alternative lineages","Lyz2",89.5057034220532,13.2358632323485,2.65576436043325
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Alternative lineages","Csf1r",2.20532319391635,0.0674598203187566,0.0652818263666147
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Alternative lineages","S100a8",6.08365019011407,0.199016968525246,0.181502028176467
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Alternative lineages","Epcam",13.8022813688213,0.55981995537138,0.444570401377353
+"sct_cca_nk","SCT-CCA","Cluster 11: TCR-",2630,"Alternative lineages","Krt8",23.3079847908745,1.03503432697642,0.710512687045371

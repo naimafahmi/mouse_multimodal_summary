@@ -1,0 +1,41 @@
+"cluster","major_cell_type","confidence","review_note","cells","percent_of_all_cells","dominant_sample","dominant_sample_percent"
+"0","Macrophages","high","Lyz2/Itgax/Chil3-high alveolar-macrophage-like; CellMarker lung.Myeloid/Immune; SingleR Macrophages",14917,12.22,"F",21.3
+"1","B cells","high","Cd79a/Ms4a1/Cd19; CellMarker lung.B cell; SingleR B cells",9855,8.07,"H",27.5
+"2","Neutrophils","moderate","S100a8/S100a9/Csf3r and CellMarker lung.Neutrophil; 99.5% sample A; epithelial ambient signature detected in 74% of cells",7013,5.74,"A",99.5
+"3","Epithelial cells","high","Epcam/Krt-high; CellMarker lung.Epithelial cell p=5e-87; SingleR label (Endothelial) uninformative",6230,5.1,"C",62
+"4","Endothelial cells","high","Pecam1/Cdh5/Kdr/Emcn; CellMarker lung.Endothelial cell p=4e-117",5774,4.73,"F",17
+"5","Macrophages","high","C1qa/C1qb/C1qc/Apoe; CellMarker lung.Macrophage; SingleR Macrophages",5654,4.63,"D",24.3
+"6","T cells","moderate","Cd3-positive with Lef1/Tcf7 (naive-type); SingleR delta 0.06; T_cell UCell 0.39",5048,4.14,"B",20.6
+"7","Neutrophils","high","Retnlg/S100a8/S100a9/Cxcr2; CellMarker lung.Neutrophil; SingleR Granulocytes",4856,3.98,"B",38.3
+"8","Epithelial cells","moderate","Epcam/Krt18/Krt19; 99.3% sample A; SingleR label (Macrophages) unsupported",4844,3.97,"A",99.3
+"9","Epithelial cells","moderate","Sftpc-high and CellMarker Type II pneumocyte; top markers (Ank3/Cacna1c/Prdm16) atypical; SingleR unsupported",4593,3.76,"G",27.3
+"10","Monocytes","high","Csf1r/Adgre4/Clec4a1/F13a1; CellMarker immune.Monocyte; SingleR Monocytes",3856,3.16,"D",17.5
+"11","Macrophages","moderate","Myeloid signal (Fabp5/Atp6v0d2) with strong surfactant signal (Alveolar_II UCell 0.62); possible ambient or doublet contribution",3797,3.11,"G",32.1
+"12","T cells","high","Cd3-positive with Il2ra/Icos/Ctla4 (activated/regulatory-type); SingleR T cells delta 0.69",3498,2.87,"B",24.9
+"13","Endothelial cells","high","Pecam1/Cdh5; CellMarker lung.Endothelial cell p=2e-49",3443,2.82,"H",28.7
+"14","Epithelial cells","moderate","Type II pneumocyte markers plus Gkn1/Tff1; 98.8% sample B; SingleR unsupported",3071,2.52,"B",98.8
+"15","Endothelial cells","high","Ace/Calcrl/Ly6c1; CellMarker lung.Endothelial cell p=7e-74",2836,2.32,"H",21.9
+"16","Epithelial cells","moderate","Muc5b/Dmbt1/Gkn2 secretory-type; 94.1% sample C; CellMarker lung.Cancer cell set also enriched",2733,2.24,"C",94.1
+"17","Epithelial cells","moderate","Type II pneumocyte markers (S100g/Cbr2); SingleR unsupported",2601,2.13,"H",42.5
+"18","T cells","high","Cd8a/Cd8b1/Ccl5; CellMarker immune.T cell; SingleR T cells",2575,2.11,"D",45.7
+"19","NK cells","high","Ncr1/Klra8/Gzma; CellMarker immune.NK cell p=6e-33; SingleR NK cells",2491,2.04,"B",20.5
+"20","Epithelial cells","moderate","Epcam-positive; CellMarker lung.Epithelial cell p=9e-103; Hnf4a/Pkhd1 atypical for lung; 61% sample C",2404,1.97,"C",60.9
+"21","Proliferating cells","moderate","Pclaf/Birc5/Bub1 cell-cycle genes; mixed lineage; CellMarker Fibroblast hit driven by cell-cycle genes",2397,1.96,"G",23.2
+"22","Fibroblasts","high","Col1a1/Dcn/Mgp/Bgn; CellMarker lung.Matrix fibroblast p=5e-85; SingleR Fibroblasts",2369,1.94,"H",18.7
+"23","Dendritic cells","high","Flt3/H2-Ab1/Cst3; CellMarker lung.Dendritic cell 24/28",2295,1.88,"H",19.2
+"24","Epithelial cells","high","Ager-high alveolar epithelial; CellMarker lung.Epithelial cell p=9e-149 with Type I/II pneumocyte sets",2292,1.88,"G",38
+"25","B cells","moderate","Ebf1/Bank1/Pax5 but B_cell signature detected in only 40% of cells; 56% sample B",1697,1.39,"B",56.3
+"26","Epithelial cells","high","Epcam/Krt-positive; CellMarker lung.Epithelial cell p=2e-126 with Type II/Clara sets",1442,1.18,"D",27.9
+"27","Erythroid cells","high","Hbb/Hba/Alas2; CellMarker Erythroid terminal differentiation cell 6/8; only 250 markers",1410,1.16,"E",32.5
+"28","T cells","moderate","Cd5/Trac/Itk/Icos; 99.6% sample A; epithelial ambient signature detected in 73% of cells",1265,1.04,"A",99.6
+"29","B cells","high","Pax5/Cd19/Bank1/Pou2af1; CellMarker immune.B cell; 99.9% sample A",1126,0.92,"A",99.9
+"30","Unresolved","low","No clear lineage markers (Htr2c/Kcnip4/Nrg4/Lepr); SingleR Macrophages delta 0.27 not supported by C1q/Csf1r",1005,0.82,"B",32.2
+"31","Unresolved","low","Cd3-positive with Rag1/Dntt/Ccr9 (immature-lymphocyte-like); atypical for lung; 518 cells",518,0.42,"H",48.8
+"32","T cells","moderate","Cd3-positive with cell-cycle genes (H1f5/Clspn/Pclaf); proliferating T cells",428,0.35,"D",31.1
+"33","Macrophages","high","C1q-positive; Macrophage UCell 0.83; Prg4/Alox15 subtype",400,0.33,"H",63.8
+"34","B cells","high","Ighd/Cd79b/Pou2af1; CellMarker immune.B cell; 98.0% sample C",393,0.32,"C",98
+"35","Platelets/megakaryocytes","high","Tubb1/Gp9/Gp5/Treml1; CellMarker lung.Megakaryocyte 4/4 and immune.Platelet 4/5",334,0.27,"H",29.6
+"36","Plasma cells","high","Jchain/Mzb1/Xbp1/Tnfrsf17; CellMarker lung.Plasma cell 8/12",228,0.19,"D",32.9
+"37","Epithelial cells","high","Cilia genes (Cfap65/Cfap44/Zbbx); CellMarker lung.Ciliated cell 35/37; SingleR Epithelial",191,0.16,"A",22
+"38","Endothelial cells","high","Ccl21a/Reln/Stab2 lymphatic-type; CellMarker lung.Endothelial cell p=2e-76",150,0.12,"D",25.3
+"39","Unresolved","low","B/plasma-like (Igkc/Mzb1/Pax5) but only 47 cells",47,0.04,"E",38.3
